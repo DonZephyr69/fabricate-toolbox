@@ -1,0 +1,3574 @@
+[
+  {
+    "slug": "pla-to-petg-calculator",
+    "category": "Material Conversion",
+    "title": "PLA to PETG Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PLA to PETG. Instant physical density calculator based on material specs.",
+    "h1": "PLA to PETG Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PLA",
+      "targetMaterial": "PETG",
+      "sourceDensity": 1.24,
+      "targetDensity": 1.27,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PETG heavier than PLA for identical models?",
+        "answer": "Yes. PETG has a physical density of 1.27 g/cm\u00b3 versus PLA's 1.24 g/cm\u00b3, making identical prints roughly 2.42% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from PLA to PETG?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (PLA) to 230\u2013250\u00b0C (PETG) and bed temps from 50\u201360\u00b0C to 70\u201380\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pla-to-abs-calculator",
+    "category": "Material Conversion",
+    "title": "PLA to ABS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PLA to ABS. Instant physical density calculator based on material specs.",
+    "h1": "PLA to ABS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PLA",
+      "targetMaterial": "ABS",
+      "sourceDensity": 1.24,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ABS lighter than PLA for identical models?",
+        "answer": "Yes. ABS has a physical density of 1.04 g/cm\u00b3 versus PLA's 1.24 g/cm\u00b3, making identical prints roughly 16.13% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PLA to ABS?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (PLA) to 230\u2013260\u00b0C (ABS) and bed temps from 50\u201360\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pla-to-tpu-calculator",
+    "category": "Material Conversion",
+    "title": "PLA to TPU Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PLA to TPU. Instant physical density calculator based on material specs.",
+    "h1": "PLA to TPU Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PLA",
+      "targetMaterial": "TPU",
+      "sourceDensity": 1.24,
+      "targetDensity": 1.21,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is TPU lighter than PLA for identical models?",
+        "answer": "Yes. TPU has a physical density of 1.21 g/cm\u00b3 versus PLA's 1.24 g/cm\u00b3, making identical prints roughly 2.42% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PLA to TPU?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (PLA) to 210\u2013230\u00b0C (TPU) and bed temps from 50\u201360\u00b0C to 30\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pla-to-nylon-calculator",
+    "category": "Material Conversion",
+    "title": "PLA to Nylon (PA) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PLA to Nylon (PA). Instant physical density calculator based on material specs.",
+    "h1": "PLA to Nylon (PA) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PLA",
+      "targetMaterial": "Nylon (PA)",
+      "sourceDensity": 1.24,
+      "targetDensity": 1.14,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Nylon (PA) lighter than PLA for identical models?",
+        "answer": "Yes. Nylon (PA) has a physical density of 1.14 g/cm\u00b3 versus PLA's 1.24 g/cm\u00b3, making identical prints roughly 8.06% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PLA to Nylon (PA)?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (PLA) to 240\u2013270\u00b0C (Nylon (PA)) and bed temps from 50\u201360\u00b0C to 70\u201390\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pla-to-asa-calculator",
+    "category": "Material Conversion",
+    "title": "PLA to ASA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PLA to ASA. Instant physical density calculator based on material specs.",
+    "h1": "PLA to ASA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PLA",
+      "targetMaterial": "ASA",
+      "sourceDensity": 1.24,
+      "targetDensity": 1.07,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ASA lighter than PLA for identical models?",
+        "answer": "Yes. ASA has a physical density of 1.07 g/cm\u00b3 versus PLA's 1.24 g/cm\u00b3, making identical prints roughly 13.71% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PLA to ASA?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (PLA) to 240\u2013260\u00b0C (ASA) and bed temps from 50\u201360\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pla-to-pc-calculator",
+    "category": "Material Conversion",
+    "title": "PLA to Polycarbonate (PC) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PLA to Polycarbonate (PC). Instant physical density calculator based on material specs.",
+    "h1": "PLA to Polycarbonate (PC) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PLA",
+      "targetMaterial": "Polycarbonate (PC)",
+      "sourceDensity": 1.24,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Polycarbonate (PC) lighter than PLA for identical models?",
+        "answer": "Yes. Polycarbonate (PC) has a physical density of 1.2 g/cm\u00b3 versus PLA's 1.24 g/cm\u00b3, making identical prints roughly 3.23% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PLA to Polycarbonate (PC)?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (PLA) to 260\u2013300\u00b0C (Polycarbonate (PC)) and bed temps from 50\u201360\u00b0C to 100\u2013120\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pla-to-resin-calculator",
+    "category": "Material Conversion",
+    "title": "PLA to Standard Resin Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PLA to Standard Resin. Instant physical density calculator based on material specs.",
+    "h1": "PLA to Standard Resin Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PLA",
+      "targetMaterial": "Standard Resin",
+      "sourceDensity": 1.24,
+      "targetDensity": 1.15,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Standard Resin lighter than PLA for identical models?",
+        "answer": "Yes. Standard Resin has a physical density of 1.15 g/cm\u00b3 versus PLA's 1.24 g/cm\u00b3, making identical prints roughly 7.26% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PLA to Standard Resin?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (PLA) to UV 405nm (Standard Resin) and bed temps from 50\u201360\u00b0C to N/A."
+      }
+    ]
+  },
+  {
+    "slug": "pla-to-wood-pla-calculator",
+    "category": "Material Conversion",
+    "title": "PLA to Wood PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PLA to Wood PLA. Instant physical density calculator based on material specs.",
+    "h1": "PLA to Wood PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PLA",
+      "targetMaterial": "Wood PLA",
+      "sourceDensity": 1.24,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Wood PLA lighter than PLA for identical models?",
+        "answer": "Yes. Wood PLA has a physical density of 1.2 g/cm\u00b3 versus PLA's 1.24 g/cm\u00b3, making identical prints roughly 3.23% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PLA to Wood PLA?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (PLA) to 190\u2013220\u00b0C (Wood PLA) and bed temps from 50\u201360\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pla-to-cf-pla-calculator",
+    "category": "Material Conversion",
+    "title": "PLA to Carbon Fiber PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PLA to Carbon Fiber PLA. Instant physical density calculator based on material specs.",
+    "h1": "PLA to Carbon Fiber PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PLA",
+      "targetMaterial": "Carbon Fiber PLA",
+      "sourceDensity": 1.24,
+      "targetDensity": 1.29,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Carbon Fiber PLA heavier than PLA for identical models?",
+        "answer": "Yes. Carbon Fiber PLA has a physical density of 1.29 g/cm\u00b3 versus PLA's 1.24 g/cm\u00b3, making identical prints roughly 4.03% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from PLA to Carbon Fiber PLA?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (PLA) to 200\u2013220\u00b0C (Carbon Fiber PLA) and bed temps from 50\u201360\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pla-to-hips-calculator",
+    "category": "Material Conversion",
+    "title": "PLA to HIPS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PLA to HIPS. Instant physical density calculator based on material specs.",
+    "h1": "PLA to HIPS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PLA",
+      "targetMaterial": "HIPS",
+      "sourceDensity": 1.24,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is HIPS lighter than PLA for identical models?",
+        "answer": "Yes. HIPS has a physical density of 1.04 g/cm\u00b3 versus PLA's 1.24 g/cm\u00b3, making identical prints roughly 16.13% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PLA to HIPS?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (PLA) to 230\u2013250\u00b0C (HIPS) and bed temps from 50\u201360\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pla-to-pvb-calculator",
+    "category": "Material Conversion",
+    "title": "PLA to PVB Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PLA to PVB. Instant physical density calculator based on material specs.",
+    "h1": "PLA to PVB Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PLA",
+      "targetMaterial": "PVB",
+      "sourceDensity": 1.24,
+      "targetDensity": 1.1,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PVB lighter than PLA for identical models?",
+        "answer": "Yes. PVB has a physical density of 1.1 g/cm\u00b3 versus PLA's 1.24 g/cm\u00b3, making identical prints roughly 11.29% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PLA to PVB?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (PLA) to 200\u2013220\u00b0C (PVB) and bed temps from 50\u201360\u00b0C to 60\u201375\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "petg-to-pla-calculator",
+    "category": "Material Conversion",
+    "title": "PETG to PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PETG to PLA. Instant physical density calculator based on material specs.",
+    "h1": "PETG to PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PETG",
+      "targetMaterial": "PLA",
+      "sourceDensity": 1.27,
+      "targetDensity": 1.24,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PLA lighter than PETG for identical models?",
+        "answer": "Yes. PLA has a physical density of 1.24 g/cm\u00b3 versus PETG's 1.27 g/cm\u00b3, making identical prints roughly 2.36% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PETG to PLA?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (PETG) to 190\u2013220\u00b0C (PLA) and bed temps from 70\u201380\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "petg-to-abs-calculator",
+    "category": "Material Conversion",
+    "title": "PETG to ABS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PETG to ABS. Instant physical density calculator based on material specs.",
+    "h1": "PETG to ABS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PETG",
+      "targetMaterial": "ABS",
+      "sourceDensity": 1.27,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ABS lighter than PETG for identical models?",
+        "answer": "Yes. ABS has a physical density of 1.04 g/cm\u00b3 versus PETG's 1.27 g/cm\u00b3, making identical prints roughly 18.11% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PETG to ABS?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (PETG) to 230\u2013260\u00b0C (ABS) and bed temps from 70\u201380\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "petg-to-tpu-calculator",
+    "category": "Material Conversion",
+    "title": "PETG to TPU Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PETG to TPU. Instant physical density calculator based on material specs.",
+    "h1": "PETG to TPU Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PETG",
+      "targetMaterial": "TPU",
+      "sourceDensity": 1.27,
+      "targetDensity": 1.21,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is TPU lighter than PETG for identical models?",
+        "answer": "Yes. TPU has a physical density of 1.21 g/cm\u00b3 versus PETG's 1.27 g/cm\u00b3, making identical prints roughly 4.72% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PETG to TPU?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (PETG) to 210\u2013230\u00b0C (TPU) and bed temps from 70\u201380\u00b0C to 30\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "petg-to-nylon-calculator",
+    "category": "Material Conversion",
+    "title": "PETG to Nylon (PA) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PETG to Nylon (PA). Instant physical density calculator based on material specs.",
+    "h1": "PETG to Nylon (PA) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PETG",
+      "targetMaterial": "Nylon (PA)",
+      "sourceDensity": 1.27,
+      "targetDensity": 1.14,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Nylon (PA) lighter than PETG for identical models?",
+        "answer": "Yes. Nylon (PA) has a physical density of 1.14 g/cm\u00b3 versus PETG's 1.27 g/cm\u00b3, making identical prints roughly 10.24% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PETG to Nylon (PA)?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (PETG) to 240\u2013270\u00b0C (Nylon (PA)) and bed temps from 70\u201380\u00b0C to 70\u201390\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "petg-to-asa-calculator",
+    "category": "Material Conversion",
+    "title": "PETG to ASA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PETG to ASA. Instant physical density calculator based on material specs.",
+    "h1": "PETG to ASA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PETG",
+      "targetMaterial": "ASA",
+      "sourceDensity": 1.27,
+      "targetDensity": 1.07,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ASA lighter than PETG for identical models?",
+        "answer": "Yes. ASA has a physical density of 1.07 g/cm\u00b3 versus PETG's 1.27 g/cm\u00b3, making identical prints roughly 15.75% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PETG to ASA?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (PETG) to 240\u2013260\u00b0C (ASA) and bed temps from 70\u201380\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "petg-to-pc-calculator",
+    "category": "Material Conversion",
+    "title": "PETG to Polycarbonate (PC) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PETG to Polycarbonate (PC). Instant physical density calculator based on material specs.",
+    "h1": "PETG to Polycarbonate (PC) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PETG",
+      "targetMaterial": "Polycarbonate (PC)",
+      "sourceDensity": 1.27,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Polycarbonate (PC) lighter than PETG for identical models?",
+        "answer": "Yes. Polycarbonate (PC) has a physical density of 1.2 g/cm\u00b3 versus PETG's 1.27 g/cm\u00b3, making identical prints roughly 5.51% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PETG to Polycarbonate (PC)?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (PETG) to 260\u2013300\u00b0C (Polycarbonate (PC)) and bed temps from 70\u201380\u00b0C to 100\u2013120\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "petg-to-resin-calculator",
+    "category": "Material Conversion",
+    "title": "PETG to Standard Resin Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PETG to Standard Resin. Instant physical density calculator based on material specs.",
+    "h1": "PETG to Standard Resin Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PETG",
+      "targetMaterial": "Standard Resin",
+      "sourceDensity": 1.27,
+      "targetDensity": 1.15,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Standard Resin lighter than PETG for identical models?",
+        "answer": "Yes. Standard Resin has a physical density of 1.15 g/cm\u00b3 versus PETG's 1.27 g/cm\u00b3, making identical prints roughly 9.45% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PETG to Standard Resin?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (PETG) to UV 405nm (Standard Resin) and bed temps from 70\u201380\u00b0C to N/A."
+      }
+    ]
+  },
+  {
+    "slug": "petg-to-wood-pla-calculator",
+    "category": "Material Conversion",
+    "title": "PETG to Wood PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PETG to Wood PLA. Instant physical density calculator based on material specs.",
+    "h1": "PETG to Wood PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PETG",
+      "targetMaterial": "Wood PLA",
+      "sourceDensity": 1.27,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Wood PLA lighter than PETG for identical models?",
+        "answer": "Yes. Wood PLA has a physical density of 1.2 g/cm\u00b3 versus PETG's 1.27 g/cm\u00b3, making identical prints roughly 5.51% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PETG to Wood PLA?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (PETG) to 190\u2013220\u00b0C (Wood PLA) and bed temps from 70\u201380\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "petg-to-cf-pla-calculator",
+    "category": "Material Conversion",
+    "title": "PETG to Carbon Fiber PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PETG to Carbon Fiber PLA. Instant physical density calculator based on material specs.",
+    "h1": "PETG to Carbon Fiber PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PETG",
+      "targetMaterial": "Carbon Fiber PLA",
+      "sourceDensity": 1.27,
+      "targetDensity": 1.29,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Carbon Fiber PLA heavier than PETG for identical models?",
+        "answer": "Yes. Carbon Fiber PLA has a physical density of 1.29 g/cm\u00b3 versus PETG's 1.27 g/cm\u00b3, making identical prints roughly 1.57% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from PETG to Carbon Fiber PLA?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (PETG) to 200\u2013220\u00b0C (Carbon Fiber PLA) and bed temps from 70\u201380\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "petg-to-hips-calculator",
+    "category": "Material Conversion",
+    "title": "PETG to HIPS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PETG to HIPS. Instant physical density calculator based on material specs.",
+    "h1": "PETG to HIPS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PETG",
+      "targetMaterial": "HIPS",
+      "sourceDensity": 1.27,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is HIPS lighter than PETG for identical models?",
+        "answer": "Yes. HIPS has a physical density of 1.04 g/cm\u00b3 versus PETG's 1.27 g/cm\u00b3, making identical prints roughly 18.11% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PETG to HIPS?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (PETG) to 230\u2013250\u00b0C (HIPS) and bed temps from 70\u201380\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "petg-to-pvb-calculator",
+    "category": "Material Conversion",
+    "title": "PETG to PVB Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PETG to PVB. Instant physical density calculator based on material specs.",
+    "h1": "PETG to PVB Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PETG",
+      "targetMaterial": "PVB",
+      "sourceDensity": 1.27,
+      "targetDensity": 1.1,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PVB lighter than PETG for identical models?",
+        "answer": "Yes. PVB has a physical density of 1.1 g/cm\u00b3 versus PETG's 1.27 g/cm\u00b3, making identical prints roughly 13.39% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PETG to PVB?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (PETG) to 200\u2013220\u00b0C (PVB) and bed temps from 70\u201380\u00b0C to 60\u201375\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "abs-to-pla-calculator",
+    "category": "Material Conversion",
+    "title": "ABS to PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ABS to PLA. Instant physical density calculator based on material specs.",
+    "h1": "ABS to PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ABS",
+      "targetMaterial": "PLA",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.24,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PLA heavier than ABS for identical models?",
+        "answer": "Yes. PLA has a physical density of 1.24 g/cm\u00b3 versus ABS's 1.04 g/cm\u00b3, making identical prints roughly 19.23% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ABS to PLA?",
+        "answer": "Expect to adjust hotend temps from 230\u2013260\u00b0C (ABS) to 190\u2013220\u00b0C (PLA) and bed temps from 90\u2013110\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "abs-to-petg-calculator",
+    "category": "Material Conversion",
+    "title": "ABS to PETG Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ABS to PETG. Instant physical density calculator based on material specs.",
+    "h1": "ABS to PETG Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ABS",
+      "targetMaterial": "PETG",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.27,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PETG heavier than ABS for identical models?",
+        "answer": "Yes. PETG has a physical density of 1.27 g/cm\u00b3 versus ABS's 1.04 g/cm\u00b3, making identical prints roughly 22.12% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ABS to PETG?",
+        "answer": "Expect to adjust hotend temps from 230\u2013260\u00b0C (ABS) to 230\u2013250\u00b0C (PETG) and bed temps from 90\u2013110\u00b0C to 70\u201380\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "abs-to-tpu-calculator",
+    "category": "Material Conversion",
+    "title": "ABS to TPU Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ABS to TPU. Instant physical density calculator based on material specs.",
+    "h1": "ABS to TPU Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ABS",
+      "targetMaterial": "TPU",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.21,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is TPU heavier than ABS for identical models?",
+        "answer": "Yes. TPU has a physical density of 1.21 g/cm\u00b3 versus ABS's 1.04 g/cm\u00b3, making identical prints roughly 16.35% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ABS to TPU?",
+        "answer": "Expect to adjust hotend temps from 230\u2013260\u00b0C (ABS) to 210\u2013230\u00b0C (TPU) and bed temps from 90\u2013110\u00b0C to 30\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "abs-to-nylon-calculator",
+    "category": "Material Conversion",
+    "title": "ABS to Nylon (PA) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ABS to Nylon (PA). Instant physical density calculator based on material specs.",
+    "h1": "ABS to Nylon (PA) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ABS",
+      "targetMaterial": "Nylon (PA)",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.14,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Nylon (PA) heavier than ABS for identical models?",
+        "answer": "Yes. Nylon (PA) has a physical density of 1.14 g/cm\u00b3 versus ABS's 1.04 g/cm\u00b3, making identical prints roughly 9.62% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ABS to Nylon (PA)?",
+        "answer": "Expect to adjust hotend temps from 230\u2013260\u00b0C (ABS) to 240\u2013270\u00b0C (Nylon (PA)) and bed temps from 90\u2013110\u00b0C to 70\u201390\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "abs-to-asa-calculator",
+    "category": "Material Conversion",
+    "title": "ABS to ASA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ABS to ASA. Instant physical density calculator based on material specs.",
+    "h1": "ABS to ASA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ABS",
+      "targetMaterial": "ASA",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.07,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ASA heavier than ABS for identical models?",
+        "answer": "Yes. ASA has a physical density of 1.07 g/cm\u00b3 versus ABS's 1.04 g/cm\u00b3, making identical prints roughly 2.88% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ABS to ASA?",
+        "answer": "Expect to adjust hotend temps from 230\u2013260\u00b0C (ABS) to 240\u2013260\u00b0C (ASA) and bed temps from 90\u2013110\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "abs-to-pc-calculator",
+    "category": "Material Conversion",
+    "title": "ABS to Polycarbonate (PC) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ABS to Polycarbonate (PC). Instant physical density calculator based on material specs.",
+    "h1": "ABS to Polycarbonate (PC) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ABS",
+      "targetMaterial": "Polycarbonate (PC)",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Polycarbonate (PC) heavier than ABS for identical models?",
+        "answer": "Yes. Polycarbonate (PC) has a physical density of 1.2 g/cm\u00b3 versus ABS's 1.04 g/cm\u00b3, making identical prints roughly 15.38% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ABS to Polycarbonate (PC)?",
+        "answer": "Expect to adjust hotend temps from 230\u2013260\u00b0C (ABS) to 260\u2013300\u00b0C (Polycarbonate (PC)) and bed temps from 90\u2013110\u00b0C to 100\u2013120\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "abs-to-resin-calculator",
+    "category": "Material Conversion",
+    "title": "ABS to Standard Resin Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ABS to Standard Resin. Instant physical density calculator based on material specs.",
+    "h1": "ABS to Standard Resin Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ABS",
+      "targetMaterial": "Standard Resin",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.15,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Standard Resin heavier than ABS for identical models?",
+        "answer": "Yes. Standard Resin has a physical density of 1.15 g/cm\u00b3 versus ABS's 1.04 g/cm\u00b3, making identical prints roughly 10.58% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ABS to Standard Resin?",
+        "answer": "Expect to adjust hotend temps from 230\u2013260\u00b0C (ABS) to UV 405nm (Standard Resin) and bed temps from 90\u2013110\u00b0C to N/A."
+      }
+    ]
+  },
+  {
+    "slug": "abs-to-wood-pla-calculator",
+    "category": "Material Conversion",
+    "title": "ABS to Wood PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ABS to Wood PLA. Instant physical density calculator based on material specs.",
+    "h1": "ABS to Wood PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ABS",
+      "targetMaterial": "Wood PLA",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Wood PLA heavier than ABS for identical models?",
+        "answer": "Yes. Wood PLA has a physical density of 1.2 g/cm\u00b3 versus ABS's 1.04 g/cm\u00b3, making identical prints roughly 15.38% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ABS to Wood PLA?",
+        "answer": "Expect to adjust hotend temps from 230\u2013260\u00b0C (ABS) to 190\u2013220\u00b0C (Wood PLA) and bed temps from 90\u2013110\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "abs-to-cf-pla-calculator",
+    "category": "Material Conversion",
+    "title": "ABS to Carbon Fiber PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ABS to Carbon Fiber PLA. Instant physical density calculator based on material specs.",
+    "h1": "ABS to Carbon Fiber PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ABS",
+      "targetMaterial": "Carbon Fiber PLA",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.29,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Carbon Fiber PLA heavier than ABS for identical models?",
+        "answer": "Yes. Carbon Fiber PLA has a physical density of 1.29 g/cm\u00b3 versus ABS's 1.04 g/cm\u00b3, making identical prints roughly 24.04% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ABS to Carbon Fiber PLA?",
+        "answer": "Expect to adjust hotend temps from 230\u2013260\u00b0C (ABS) to 200\u2013220\u00b0C (Carbon Fiber PLA) and bed temps from 90\u2013110\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "abs-to-hips-calculator",
+    "category": "Material Conversion",
+    "title": "ABS to HIPS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ABS to HIPS. Instant physical density calculator based on material specs.",
+    "h1": "ABS to HIPS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ABS",
+      "targetMaterial": "HIPS",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Does HIPS weigh the same as ABS for identical models?",
+        "answer": "Yes. HIPS has a physical density of 1.04 g/cm\u00b3 versus ABS's 1.04 g/cm\u00b3, making identical prints roughly the same weight."
+      },
+      {
+        "question": "What temperature changes are required switching from ABS to HIPS?",
+        "answer": "Expect to adjust hotend temps from 230\u2013260\u00b0C (ABS) to 230\u2013250\u00b0C (HIPS) and bed temps from 90\u2013110\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "abs-to-pvb-calculator",
+    "category": "Material Conversion",
+    "title": "ABS to PVB Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ABS to PVB. Instant physical density calculator based on material specs.",
+    "h1": "ABS to PVB Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ABS",
+      "targetMaterial": "PVB",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.1,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PVB heavier than ABS for identical models?",
+        "answer": "Yes. PVB has a physical density of 1.1 g/cm\u00b3 versus ABS's 1.04 g/cm\u00b3, making identical prints roughly 5.77% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ABS to PVB?",
+        "answer": "Expect to adjust hotend temps from 230\u2013260\u00b0C (ABS) to 200\u2013220\u00b0C (PVB) and bed temps from 90\u2013110\u00b0C to 60\u201375\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "tpu-to-pla-calculator",
+    "category": "Material Conversion",
+    "title": "TPU to PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from TPU to PLA. Instant physical density calculator based on material specs.",
+    "h1": "TPU to PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "TPU",
+      "targetMaterial": "PLA",
+      "sourceDensity": 1.21,
+      "targetDensity": 1.24,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PLA heavier than TPU for identical models?",
+        "answer": "Yes. PLA has a physical density of 1.24 g/cm\u00b3 versus TPU's 1.21 g/cm\u00b3, making identical prints roughly 2.48% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from TPU to PLA?",
+        "answer": "Expect to adjust hotend temps from 210\u2013230\u00b0C (TPU) to 190\u2013220\u00b0C (PLA) and bed temps from 30\u201360\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "tpu-to-petg-calculator",
+    "category": "Material Conversion",
+    "title": "TPU to PETG Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from TPU to PETG. Instant physical density calculator based on material specs.",
+    "h1": "TPU to PETG Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "TPU",
+      "targetMaterial": "PETG",
+      "sourceDensity": 1.21,
+      "targetDensity": 1.27,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PETG heavier than TPU for identical models?",
+        "answer": "Yes. PETG has a physical density of 1.27 g/cm\u00b3 versus TPU's 1.21 g/cm\u00b3, making identical prints roughly 4.96% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from TPU to PETG?",
+        "answer": "Expect to adjust hotend temps from 210\u2013230\u00b0C (TPU) to 230\u2013250\u00b0C (PETG) and bed temps from 30\u201360\u00b0C to 70\u201380\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "tpu-to-abs-calculator",
+    "category": "Material Conversion",
+    "title": "TPU to ABS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from TPU to ABS. Instant physical density calculator based on material specs.",
+    "h1": "TPU to ABS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "TPU",
+      "targetMaterial": "ABS",
+      "sourceDensity": 1.21,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ABS lighter than TPU for identical models?",
+        "answer": "Yes. ABS has a physical density of 1.04 g/cm\u00b3 versus TPU's 1.21 g/cm\u00b3, making identical prints roughly 14.05% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from TPU to ABS?",
+        "answer": "Expect to adjust hotend temps from 210\u2013230\u00b0C (TPU) to 230\u2013260\u00b0C (ABS) and bed temps from 30\u201360\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "tpu-to-nylon-calculator",
+    "category": "Material Conversion",
+    "title": "TPU to Nylon (PA) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from TPU to Nylon (PA). Instant physical density calculator based on material specs.",
+    "h1": "TPU to Nylon (PA) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "TPU",
+      "targetMaterial": "Nylon (PA)",
+      "sourceDensity": 1.21,
+      "targetDensity": 1.14,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Nylon (PA) lighter than TPU for identical models?",
+        "answer": "Yes. Nylon (PA) has a physical density of 1.14 g/cm\u00b3 versus TPU's 1.21 g/cm\u00b3, making identical prints roughly 5.79% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from TPU to Nylon (PA)?",
+        "answer": "Expect to adjust hotend temps from 210\u2013230\u00b0C (TPU) to 240\u2013270\u00b0C (Nylon (PA)) and bed temps from 30\u201360\u00b0C to 70\u201390\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "tpu-to-asa-calculator",
+    "category": "Material Conversion",
+    "title": "TPU to ASA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from TPU to ASA. Instant physical density calculator based on material specs.",
+    "h1": "TPU to ASA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "TPU",
+      "targetMaterial": "ASA",
+      "sourceDensity": 1.21,
+      "targetDensity": 1.07,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ASA lighter than TPU for identical models?",
+        "answer": "Yes. ASA has a physical density of 1.07 g/cm\u00b3 versus TPU's 1.21 g/cm\u00b3, making identical prints roughly 11.57% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from TPU to ASA?",
+        "answer": "Expect to adjust hotend temps from 210\u2013230\u00b0C (TPU) to 240\u2013260\u00b0C (ASA) and bed temps from 30\u201360\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "tpu-to-pc-calculator",
+    "category": "Material Conversion",
+    "title": "TPU to Polycarbonate (PC) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from TPU to Polycarbonate (PC). Instant physical density calculator based on material specs.",
+    "h1": "TPU to Polycarbonate (PC) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "TPU",
+      "targetMaterial": "Polycarbonate (PC)",
+      "sourceDensity": 1.21,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Polycarbonate (PC) lighter than TPU for identical models?",
+        "answer": "Yes. Polycarbonate (PC) has a physical density of 1.2 g/cm\u00b3 versus TPU's 1.21 g/cm\u00b3, making identical prints roughly 0.83% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from TPU to Polycarbonate (PC)?",
+        "answer": "Expect to adjust hotend temps from 210\u2013230\u00b0C (TPU) to 260\u2013300\u00b0C (Polycarbonate (PC)) and bed temps from 30\u201360\u00b0C to 100\u2013120\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "tpu-to-resin-calculator",
+    "category": "Material Conversion",
+    "title": "TPU to Standard Resin Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from TPU to Standard Resin. Instant physical density calculator based on material specs.",
+    "h1": "TPU to Standard Resin Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "TPU",
+      "targetMaterial": "Standard Resin",
+      "sourceDensity": 1.21,
+      "targetDensity": 1.15,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Standard Resin lighter than TPU for identical models?",
+        "answer": "Yes. Standard Resin has a physical density of 1.15 g/cm\u00b3 versus TPU's 1.21 g/cm\u00b3, making identical prints roughly 4.96% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from TPU to Standard Resin?",
+        "answer": "Expect to adjust hotend temps from 210\u2013230\u00b0C (TPU) to UV 405nm (Standard Resin) and bed temps from 30\u201360\u00b0C to N/A."
+      }
+    ]
+  },
+  {
+    "slug": "tpu-to-wood-pla-calculator",
+    "category": "Material Conversion",
+    "title": "TPU to Wood PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from TPU to Wood PLA. Instant physical density calculator based on material specs.",
+    "h1": "TPU to Wood PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "TPU",
+      "targetMaterial": "Wood PLA",
+      "sourceDensity": 1.21,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Wood PLA lighter than TPU for identical models?",
+        "answer": "Yes. Wood PLA has a physical density of 1.2 g/cm\u00b3 versus TPU's 1.21 g/cm\u00b3, making identical prints roughly 0.83% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from TPU to Wood PLA?",
+        "answer": "Expect to adjust hotend temps from 210\u2013230\u00b0C (TPU) to 190\u2013220\u00b0C (Wood PLA) and bed temps from 30\u201360\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "tpu-to-cf-pla-calculator",
+    "category": "Material Conversion",
+    "title": "TPU to Carbon Fiber PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from TPU to Carbon Fiber PLA. Instant physical density calculator based on material specs.",
+    "h1": "TPU to Carbon Fiber PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "TPU",
+      "targetMaterial": "Carbon Fiber PLA",
+      "sourceDensity": 1.21,
+      "targetDensity": 1.29,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Carbon Fiber PLA heavier than TPU for identical models?",
+        "answer": "Yes. Carbon Fiber PLA has a physical density of 1.29 g/cm\u00b3 versus TPU's 1.21 g/cm\u00b3, making identical prints roughly 6.61% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from TPU to Carbon Fiber PLA?",
+        "answer": "Expect to adjust hotend temps from 210\u2013230\u00b0C (TPU) to 200\u2013220\u00b0C (Carbon Fiber PLA) and bed temps from 30\u201360\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "tpu-to-hips-calculator",
+    "category": "Material Conversion",
+    "title": "TPU to HIPS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from TPU to HIPS. Instant physical density calculator based on material specs.",
+    "h1": "TPU to HIPS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "TPU",
+      "targetMaterial": "HIPS",
+      "sourceDensity": 1.21,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is HIPS lighter than TPU for identical models?",
+        "answer": "Yes. HIPS has a physical density of 1.04 g/cm\u00b3 versus TPU's 1.21 g/cm\u00b3, making identical prints roughly 14.05% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from TPU to HIPS?",
+        "answer": "Expect to adjust hotend temps from 210\u2013230\u00b0C (TPU) to 230\u2013250\u00b0C (HIPS) and bed temps from 30\u201360\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "tpu-to-pvb-calculator",
+    "category": "Material Conversion",
+    "title": "TPU to PVB Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from TPU to PVB. Instant physical density calculator based on material specs.",
+    "h1": "TPU to PVB Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "TPU",
+      "targetMaterial": "PVB",
+      "sourceDensity": 1.21,
+      "targetDensity": 1.1,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PVB lighter than TPU for identical models?",
+        "answer": "Yes. PVB has a physical density of 1.1 g/cm\u00b3 versus TPU's 1.21 g/cm\u00b3, making identical prints roughly 9.09% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from TPU to PVB?",
+        "answer": "Expect to adjust hotend temps from 210\u2013230\u00b0C (TPU) to 200\u2013220\u00b0C (PVB) and bed temps from 30\u201360\u00b0C to 60\u201375\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "nylon-to-pla-calculator",
+    "category": "Material Conversion",
+    "title": "Nylon (PA) to PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Nylon (PA) to PLA. Instant physical density calculator based on material specs.",
+    "h1": "Nylon (PA) to PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Nylon (PA)",
+      "targetMaterial": "PLA",
+      "sourceDensity": 1.14,
+      "targetDensity": 1.24,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PLA heavier than Nylon (PA) for identical models?",
+        "answer": "Yes. PLA has a physical density of 1.24 g/cm\u00b3 versus Nylon (PA)'s 1.14 g/cm\u00b3, making identical prints roughly 8.77% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Nylon (PA) to PLA?",
+        "answer": "Expect to adjust hotend temps from 240\u2013270\u00b0C (Nylon (PA)) to 190\u2013220\u00b0C (PLA) and bed temps from 70\u201390\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "nylon-to-petg-calculator",
+    "category": "Material Conversion",
+    "title": "Nylon (PA) to PETG Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Nylon (PA) to PETG. Instant physical density calculator based on material specs.",
+    "h1": "Nylon (PA) to PETG Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Nylon (PA)",
+      "targetMaterial": "PETG",
+      "sourceDensity": 1.14,
+      "targetDensity": 1.27,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PETG heavier than Nylon (PA) for identical models?",
+        "answer": "Yes. PETG has a physical density of 1.27 g/cm\u00b3 versus Nylon (PA)'s 1.14 g/cm\u00b3, making identical prints roughly 11.4% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Nylon (PA) to PETG?",
+        "answer": "Expect to adjust hotend temps from 240\u2013270\u00b0C (Nylon (PA)) to 230\u2013250\u00b0C (PETG) and bed temps from 70\u201390\u00b0C to 70\u201380\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "nylon-to-abs-calculator",
+    "category": "Material Conversion",
+    "title": "Nylon (PA) to ABS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Nylon (PA) to ABS. Instant physical density calculator based on material specs.",
+    "h1": "Nylon (PA) to ABS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Nylon (PA)",
+      "targetMaterial": "ABS",
+      "sourceDensity": 1.14,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ABS lighter than Nylon (PA) for identical models?",
+        "answer": "Yes. ABS has a physical density of 1.04 g/cm\u00b3 versus Nylon (PA)'s 1.14 g/cm\u00b3, making identical prints roughly 8.77% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Nylon (PA) to ABS?",
+        "answer": "Expect to adjust hotend temps from 240\u2013270\u00b0C (Nylon (PA)) to 230\u2013260\u00b0C (ABS) and bed temps from 70\u201390\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "nylon-to-tpu-calculator",
+    "category": "Material Conversion",
+    "title": "Nylon (PA) to TPU Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Nylon (PA) to TPU. Instant physical density calculator based on material specs.",
+    "h1": "Nylon (PA) to TPU Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Nylon (PA)",
+      "targetMaterial": "TPU",
+      "sourceDensity": 1.14,
+      "targetDensity": 1.21,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is TPU heavier than Nylon (PA) for identical models?",
+        "answer": "Yes. TPU has a physical density of 1.21 g/cm\u00b3 versus Nylon (PA)'s 1.14 g/cm\u00b3, making identical prints roughly 6.14% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Nylon (PA) to TPU?",
+        "answer": "Expect to adjust hotend temps from 240\u2013270\u00b0C (Nylon (PA)) to 210\u2013230\u00b0C (TPU) and bed temps from 70\u201390\u00b0C to 30\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "nylon-to-asa-calculator",
+    "category": "Material Conversion",
+    "title": "Nylon (PA) to ASA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Nylon (PA) to ASA. Instant physical density calculator based on material specs.",
+    "h1": "Nylon (PA) to ASA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Nylon (PA)",
+      "targetMaterial": "ASA",
+      "sourceDensity": 1.14,
+      "targetDensity": 1.07,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ASA lighter than Nylon (PA) for identical models?",
+        "answer": "Yes. ASA has a physical density of 1.07 g/cm\u00b3 versus Nylon (PA)'s 1.14 g/cm\u00b3, making identical prints roughly 6.14% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Nylon (PA) to ASA?",
+        "answer": "Expect to adjust hotend temps from 240\u2013270\u00b0C (Nylon (PA)) to 240\u2013260\u00b0C (ASA) and bed temps from 70\u201390\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "nylon-to-pc-calculator",
+    "category": "Material Conversion",
+    "title": "Nylon (PA) to Polycarbonate (PC) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Nylon (PA) to Polycarbonate (PC). Instant physical density calculator based on material specs.",
+    "h1": "Nylon (PA) to Polycarbonate (PC) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Nylon (PA)",
+      "targetMaterial": "Polycarbonate (PC)",
+      "sourceDensity": 1.14,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Polycarbonate (PC) heavier than Nylon (PA) for identical models?",
+        "answer": "Yes. Polycarbonate (PC) has a physical density of 1.2 g/cm\u00b3 versus Nylon (PA)'s 1.14 g/cm\u00b3, making identical prints roughly 5.26% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Nylon (PA) to Polycarbonate (PC)?",
+        "answer": "Expect to adjust hotend temps from 240\u2013270\u00b0C (Nylon (PA)) to 260\u2013300\u00b0C (Polycarbonate (PC)) and bed temps from 70\u201390\u00b0C to 100\u2013120\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "nylon-to-resin-calculator",
+    "category": "Material Conversion",
+    "title": "Nylon (PA) to Standard Resin Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Nylon (PA) to Standard Resin. Instant physical density calculator based on material specs.",
+    "h1": "Nylon (PA) to Standard Resin Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Nylon (PA)",
+      "targetMaterial": "Standard Resin",
+      "sourceDensity": 1.14,
+      "targetDensity": 1.15,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Standard Resin heavier than Nylon (PA) for identical models?",
+        "answer": "Yes. Standard Resin has a physical density of 1.15 g/cm\u00b3 versus Nylon (PA)'s 1.14 g/cm\u00b3, making identical prints roughly 0.88% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Nylon (PA) to Standard Resin?",
+        "answer": "Expect to adjust hotend temps from 240\u2013270\u00b0C (Nylon (PA)) to UV 405nm (Standard Resin) and bed temps from 70\u201390\u00b0C to N/A."
+      }
+    ]
+  },
+  {
+    "slug": "nylon-to-wood-pla-calculator",
+    "category": "Material Conversion",
+    "title": "Nylon (PA) to Wood PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Nylon (PA) to Wood PLA. Instant physical density calculator based on material specs.",
+    "h1": "Nylon (PA) to Wood PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Nylon (PA)",
+      "targetMaterial": "Wood PLA",
+      "sourceDensity": 1.14,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Wood PLA heavier than Nylon (PA) for identical models?",
+        "answer": "Yes. Wood PLA has a physical density of 1.2 g/cm\u00b3 versus Nylon (PA)'s 1.14 g/cm\u00b3, making identical prints roughly 5.26% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Nylon (PA) to Wood PLA?",
+        "answer": "Expect to adjust hotend temps from 240\u2013270\u00b0C (Nylon (PA)) to 190\u2013220\u00b0C (Wood PLA) and bed temps from 70\u201390\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "nylon-to-cf-pla-calculator",
+    "category": "Material Conversion",
+    "title": "Nylon (PA) to Carbon Fiber PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Nylon (PA) to Carbon Fiber PLA. Instant physical density calculator based on material specs.",
+    "h1": "Nylon (PA) to Carbon Fiber PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Nylon (PA)",
+      "targetMaterial": "Carbon Fiber PLA",
+      "sourceDensity": 1.14,
+      "targetDensity": 1.29,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Carbon Fiber PLA heavier than Nylon (PA) for identical models?",
+        "answer": "Yes. Carbon Fiber PLA has a physical density of 1.29 g/cm\u00b3 versus Nylon (PA)'s 1.14 g/cm\u00b3, making identical prints roughly 13.16% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Nylon (PA) to Carbon Fiber PLA?",
+        "answer": "Expect to adjust hotend temps from 240\u2013270\u00b0C (Nylon (PA)) to 200\u2013220\u00b0C (Carbon Fiber PLA) and bed temps from 70\u201390\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "nylon-to-hips-calculator",
+    "category": "Material Conversion",
+    "title": "Nylon (PA) to HIPS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Nylon (PA) to HIPS. Instant physical density calculator based on material specs.",
+    "h1": "Nylon (PA) to HIPS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Nylon (PA)",
+      "targetMaterial": "HIPS",
+      "sourceDensity": 1.14,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is HIPS lighter than Nylon (PA) for identical models?",
+        "answer": "Yes. HIPS has a physical density of 1.04 g/cm\u00b3 versus Nylon (PA)'s 1.14 g/cm\u00b3, making identical prints roughly 8.77% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Nylon (PA) to HIPS?",
+        "answer": "Expect to adjust hotend temps from 240\u2013270\u00b0C (Nylon (PA)) to 230\u2013250\u00b0C (HIPS) and bed temps from 70\u201390\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "nylon-to-pvb-calculator",
+    "category": "Material Conversion",
+    "title": "Nylon (PA) to PVB Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Nylon (PA) to PVB. Instant physical density calculator based on material specs.",
+    "h1": "Nylon (PA) to PVB Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Nylon (PA)",
+      "targetMaterial": "PVB",
+      "sourceDensity": 1.14,
+      "targetDensity": 1.1,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PVB lighter than Nylon (PA) for identical models?",
+        "answer": "Yes. PVB has a physical density of 1.1 g/cm\u00b3 versus Nylon (PA)'s 1.14 g/cm\u00b3, making identical prints roughly 3.51% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Nylon (PA) to PVB?",
+        "answer": "Expect to adjust hotend temps from 240\u2013270\u00b0C (Nylon (PA)) to 200\u2013220\u00b0C (PVB) and bed temps from 70\u201390\u00b0C to 60\u201375\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "asa-to-pla-calculator",
+    "category": "Material Conversion",
+    "title": "ASA to PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ASA to PLA. Instant physical density calculator based on material specs.",
+    "h1": "ASA to PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ASA",
+      "targetMaterial": "PLA",
+      "sourceDensity": 1.07,
+      "targetDensity": 1.24,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PLA heavier than ASA for identical models?",
+        "answer": "Yes. PLA has a physical density of 1.24 g/cm\u00b3 versus ASA's 1.07 g/cm\u00b3, making identical prints roughly 15.89% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ASA to PLA?",
+        "answer": "Expect to adjust hotend temps from 240\u2013260\u00b0C (ASA) to 190\u2013220\u00b0C (PLA) and bed temps from 90\u2013110\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "asa-to-petg-calculator",
+    "category": "Material Conversion",
+    "title": "ASA to PETG Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ASA to PETG. Instant physical density calculator based on material specs.",
+    "h1": "ASA to PETG Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ASA",
+      "targetMaterial": "PETG",
+      "sourceDensity": 1.07,
+      "targetDensity": 1.27,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PETG heavier than ASA for identical models?",
+        "answer": "Yes. PETG has a physical density of 1.27 g/cm\u00b3 versus ASA's 1.07 g/cm\u00b3, making identical prints roughly 18.69% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ASA to PETG?",
+        "answer": "Expect to adjust hotend temps from 240\u2013260\u00b0C (ASA) to 230\u2013250\u00b0C (PETG) and bed temps from 90\u2013110\u00b0C to 70\u201380\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "asa-to-abs-calculator",
+    "category": "Material Conversion",
+    "title": "ASA to ABS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ASA to ABS. Instant physical density calculator based on material specs.",
+    "h1": "ASA to ABS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ASA",
+      "targetMaterial": "ABS",
+      "sourceDensity": 1.07,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ABS lighter than ASA for identical models?",
+        "answer": "Yes. ABS has a physical density of 1.04 g/cm\u00b3 versus ASA's 1.07 g/cm\u00b3, making identical prints roughly 2.8% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from ASA to ABS?",
+        "answer": "Expect to adjust hotend temps from 240\u2013260\u00b0C (ASA) to 230\u2013260\u00b0C (ABS) and bed temps from 90\u2013110\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "asa-to-tpu-calculator",
+    "category": "Material Conversion",
+    "title": "ASA to TPU Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ASA to TPU. Instant physical density calculator based on material specs.",
+    "h1": "ASA to TPU Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ASA",
+      "targetMaterial": "TPU",
+      "sourceDensity": 1.07,
+      "targetDensity": 1.21,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is TPU heavier than ASA for identical models?",
+        "answer": "Yes. TPU has a physical density of 1.21 g/cm\u00b3 versus ASA's 1.07 g/cm\u00b3, making identical prints roughly 13.08% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ASA to TPU?",
+        "answer": "Expect to adjust hotend temps from 240\u2013260\u00b0C (ASA) to 210\u2013230\u00b0C (TPU) and bed temps from 90\u2013110\u00b0C to 30\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "asa-to-nylon-calculator",
+    "category": "Material Conversion",
+    "title": "ASA to Nylon (PA) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ASA to Nylon (PA). Instant physical density calculator based on material specs.",
+    "h1": "ASA to Nylon (PA) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ASA",
+      "targetMaterial": "Nylon (PA)",
+      "sourceDensity": 1.07,
+      "targetDensity": 1.14,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Nylon (PA) heavier than ASA for identical models?",
+        "answer": "Yes. Nylon (PA) has a physical density of 1.14 g/cm\u00b3 versus ASA's 1.07 g/cm\u00b3, making identical prints roughly 6.54% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ASA to Nylon (PA)?",
+        "answer": "Expect to adjust hotend temps from 240\u2013260\u00b0C (ASA) to 240\u2013270\u00b0C (Nylon (PA)) and bed temps from 90\u2013110\u00b0C to 70\u201390\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "asa-to-pc-calculator",
+    "category": "Material Conversion",
+    "title": "ASA to Polycarbonate (PC) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ASA to Polycarbonate (PC). Instant physical density calculator based on material specs.",
+    "h1": "ASA to Polycarbonate (PC) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ASA",
+      "targetMaterial": "Polycarbonate (PC)",
+      "sourceDensity": 1.07,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Polycarbonate (PC) heavier than ASA for identical models?",
+        "answer": "Yes. Polycarbonate (PC) has a physical density of 1.2 g/cm\u00b3 versus ASA's 1.07 g/cm\u00b3, making identical prints roughly 12.15% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ASA to Polycarbonate (PC)?",
+        "answer": "Expect to adjust hotend temps from 240\u2013260\u00b0C (ASA) to 260\u2013300\u00b0C (Polycarbonate (PC)) and bed temps from 90\u2013110\u00b0C to 100\u2013120\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "asa-to-resin-calculator",
+    "category": "Material Conversion",
+    "title": "ASA to Standard Resin Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ASA to Standard Resin. Instant physical density calculator based on material specs.",
+    "h1": "ASA to Standard Resin Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ASA",
+      "targetMaterial": "Standard Resin",
+      "sourceDensity": 1.07,
+      "targetDensity": 1.15,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Standard Resin heavier than ASA for identical models?",
+        "answer": "Yes. Standard Resin has a physical density of 1.15 g/cm\u00b3 versus ASA's 1.07 g/cm\u00b3, making identical prints roughly 7.48% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ASA to Standard Resin?",
+        "answer": "Expect to adjust hotend temps from 240\u2013260\u00b0C (ASA) to UV 405nm (Standard Resin) and bed temps from 90\u2013110\u00b0C to N/A."
+      }
+    ]
+  },
+  {
+    "slug": "asa-to-wood-pla-calculator",
+    "category": "Material Conversion",
+    "title": "ASA to Wood PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ASA to Wood PLA. Instant physical density calculator based on material specs.",
+    "h1": "ASA to Wood PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ASA",
+      "targetMaterial": "Wood PLA",
+      "sourceDensity": 1.07,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Wood PLA heavier than ASA for identical models?",
+        "answer": "Yes. Wood PLA has a physical density of 1.2 g/cm\u00b3 versus ASA's 1.07 g/cm\u00b3, making identical prints roughly 12.15% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ASA to Wood PLA?",
+        "answer": "Expect to adjust hotend temps from 240\u2013260\u00b0C (ASA) to 190\u2013220\u00b0C (Wood PLA) and bed temps from 90\u2013110\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "asa-to-cf-pla-calculator",
+    "category": "Material Conversion",
+    "title": "ASA to Carbon Fiber PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ASA to Carbon Fiber PLA. Instant physical density calculator based on material specs.",
+    "h1": "ASA to Carbon Fiber PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ASA",
+      "targetMaterial": "Carbon Fiber PLA",
+      "sourceDensity": 1.07,
+      "targetDensity": 1.29,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Carbon Fiber PLA heavier than ASA for identical models?",
+        "answer": "Yes. Carbon Fiber PLA has a physical density of 1.29 g/cm\u00b3 versus ASA's 1.07 g/cm\u00b3, making identical prints roughly 20.56% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ASA to Carbon Fiber PLA?",
+        "answer": "Expect to adjust hotend temps from 240\u2013260\u00b0C (ASA) to 200\u2013220\u00b0C (Carbon Fiber PLA) and bed temps from 90\u2013110\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "asa-to-hips-calculator",
+    "category": "Material Conversion",
+    "title": "ASA to HIPS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ASA to HIPS. Instant physical density calculator based on material specs.",
+    "h1": "ASA to HIPS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ASA",
+      "targetMaterial": "HIPS",
+      "sourceDensity": 1.07,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is HIPS lighter than ASA for identical models?",
+        "answer": "Yes. HIPS has a physical density of 1.04 g/cm\u00b3 versus ASA's 1.07 g/cm\u00b3, making identical prints roughly 2.8% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from ASA to HIPS?",
+        "answer": "Expect to adjust hotend temps from 240\u2013260\u00b0C (ASA) to 230\u2013250\u00b0C (HIPS) and bed temps from 90\u2013110\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "asa-to-pvb-calculator",
+    "category": "Material Conversion",
+    "title": "ASA to PVB Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from ASA to PVB. Instant physical density calculator based on material specs.",
+    "h1": "ASA to PVB Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "ASA",
+      "targetMaterial": "PVB",
+      "sourceDensity": 1.07,
+      "targetDensity": 1.1,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PVB heavier than ASA for identical models?",
+        "answer": "Yes. PVB has a physical density of 1.1 g/cm\u00b3 versus ASA's 1.07 g/cm\u00b3, making identical prints roughly 2.8% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from ASA to PVB?",
+        "answer": "Expect to adjust hotend temps from 240\u2013260\u00b0C (ASA) to 200\u2013220\u00b0C (PVB) and bed temps from 90\u2013110\u00b0C to 60\u201375\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pc-to-pla-calculator",
+    "category": "Material Conversion",
+    "title": "Polycarbonate (PC) to PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Polycarbonate (PC) to PLA. Instant physical density calculator based on material specs.",
+    "h1": "Polycarbonate (PC) to PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Polycarbonate (PC)",
+      "targetMaterial": "PLA",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.24,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PLA heavier than Polycarbonate (PC) for identical models?",
+        "answer": "Yes. PLA has a physical density of 1.24 g/cm\u00b3 versus Polycarbonate (PC)'s 1.2 g/cm\u00b3, making identical prints roughly 3.33% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Polycarbonate (PC) to PLA?",
+        "answer": "Expect to adjust hotend temps from 260\u2013300\u00b0C (Polycarbonate (PC)) to 190\u2013220\u00b0C (PLA) and bed temps from 100\u2013120\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pc-to-petg-calculator",
+    "category": "Material Conversion",
+    "title": "Polycarbonate (PC) to PETG Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Polycarbonate (PC) to PETG. Instant physical density calculator based on material specs.",
+    "h1": "Polycarbonate (PC) to PETG Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Polycarbonate (PC)",
+      "targetMaterial": "PETG",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.27,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PETG heavier than Polycarbonate (PC) for identical models?",
+        "answer": "Yes. PETG has a physical density of 1.27 g/cm\u00b3 versus Polycarbonate (PC)'s 1.2 g/cm\u00b3, making identical prints roughly 5.83% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Polycarbonate (PC) to PETG?",
+        "answer": "Expect to adjust hotend temps from 260\u2013300\u00b0C (Polycarbonate (PC)) to 230\u2013250\u00b0C (PETG) and bed temps from 100\u2013120\u00b0C to 70\u201380\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pc-to-abs-calculator",
+    "category": "Material Conversion",
+    "title": "Polycarbonate (PC) to ABS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Polycarbonate (PC) to ABS. Instant physical density calculator based on material specs.",
+    "h1": "Polycarbonate (PC) to ABS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Polycarbonate (PC)",
+      "targetMaterial": "ABS",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ABS lighter than Polycarbonate (PC) for identical models?",
+        "answer": "Yes. ABS has a physical density of 1.04 g/cm\u00b3 versus Polycarbonate (PC)'s 1.2 g/cm\u00b3, making identical prints roughly 13.33% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Polycarbonate (PC) to ABS?",
+        "answer": "Expect to adjust hotend temps from 260\u2013300\u00b0C (Polycarbonate (PC)) to 230\u2013260\u00b0C (ABS) and bed temps from 100\u2013120\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pc-to-tpu-calculator",
+    "category": "Material Conversion",
+    "title": "Polycarbonate (PC) to TPU Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Polycarbonate (PC) to TPU. Instant physical density calculator based on material specs.",
+    "h1": "Polycarbonate (PC) to TPU Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Polycarbonate (PC)",
+      "targetMaterial": "TPU",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.21,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is TPU heavier than Polycarbonate (PC) for identical models?",
+        "answer": "Yes. TPU has a physical density of 1.21 g/cm\u00b3 versus Polycarbonate (PC)'s 1.2 g/cm\u00b3, making identical prints roughly 0.83% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Polycarbonate (PC) to TPU?",
+        "answer": "Expect to adjust hotend temps from 260\u2013300\u00b0C (Polycarbonate (PC)) to 210\u2013230\u00b0C (TPU) and bed temps from 100\u2013120\u00b0C to 30\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pc-to-nylon-calculator",
+    "category": "Material Conversion",
+    "title": "Polycarbonate (PC) to Nylon (PA) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Polycarbonate (PC) to Nylon (PA). Instant physical density calculator based on material specs.",
+    "h1": "Polycarbonate (PC) to Nylon (PA) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Polycarbonate (PC)",
+      "targetMaterial": "Nylon (PA)",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.14,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Nylon (PA) lighter than Polycarbonate (PC) for identical models?",
+        "answer": "Yes. Nylon (PA) has a physical density of 1.14 g/cm\u00b3 versus Polycarbonate (PC)'s 1.2 g/cm\u00b3, making identical prints roughly 5.0% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Polycarbonate (PC) to Nylon (PA)?",
+        "answer": "Expect to adjust hotend temps from 260\u2013300\u00b0C (Polycarbonate (PC)) to 240\u2013270\u00b0C (Nylon (PA)) and bed temps from 100\u2013120\u00b0C to 70\u201390\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pc-to-asa-calculator",
+    "category": "Material Conversion",
+    "title": "Polycarbonate (PC) to ASA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Polycarbonate (PC) to ASA. Instant physical density calculator based on material specs.",
+    "h1": "Polycarbonate (PC) to ASA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Polycarbonate (PC)",
+      "targetMaterial": "ASA",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.07,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ASA lighter than Polycarbonate (PC) for identical models?",
+        "answer": "Yes. ASA has a physical density of 1.07 g/cm\u00b3 versus Polycarbonate (PC)'s 1.2 g/cm\u00b3, making identical prints roughly 10.83% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Polycarbonate (PC) to ASA?",
+        "answer": "Expect to adjust hotend temps from 260\u2013300\u00b0C (Polycarbonate (PC)) to 240\u2013260\u00b0C (ASA) and bed temps from 100\u2013120\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pc-to-resin-calculator",
+    "category": "Material Conversion",
+    "title": "Polycarbonate (PC) to Standard Resin Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Polycarbonate (PC) to Standard Resin. Instant physical density calculator based on material specs.",
+    "h1": "Polycarbonate (PC) to Standard Resin Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Polycarbonate (PC)",
+      "targetMaterial": "Standard Resin",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.15,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Standard Resin lighter than Polycarbonate (PC) for identical models?",
+        "answer": "Yes. Standard Resin has a physical density of 1.15 g/cm\u00b3 versus Polycarbonate (PC)'s 1.2 g/cm\u00b3, making identical prints roughly 4.17% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Polycarbonate (PC) to Standard Resin?",
+        "answer": "Expect to adjust hotend temps from 260\u2013300\u00b0C (Polycarbonate (PC)) to UV 405nm (Standard Resin) and bed temps from 100\u2013120\u00b0C to N/A."
+      }
+    ]
+  },
+  {
+    "slug": "pc-to-wood-pla-calculator",
+    "category": "Material Conversion",
+    "title": "Polycarbonate (PC) to Wood PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Polycarbonate (PC) to Wood PLA. Instant physical density calculator based on material specs.",
+    "h1": "Polycarbonate (PC) to Wood PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Polycarbonate (PC)",
+      "targetMaterial": "Wood PLA",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Does Wood PLA weigh the same as Polycarbonate (PC) for identical models?",
+        "answer": "Yes. Wood PLA has a physical density of 1.2 g/cm\u00b3 versus Polycarbonate (PC)'s 1.2 g/cm\u00b3, making identical prints roughly the same weight."
+      },
+      {
+        "question": "What temperature changes are required switching from Polycarbonate (PC) to Wood PLA?",
+        "answer": "Expect to adjust hotend temps from 260\u2013300\u00b0C (Polycarbonate (PC)) to 190\u2013220\u00b0C (Wood PLA) and bed temps from 100\u2013120\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pc-to-cf-pla-calculator",
+    "category": "Material Conversion",
+    "title": "Polycarbonate (PC) to Carbon Fiber PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Polycarbonate (PC) to Carbon Fiber PLA. Instant physical density calculator based on material specs.",
+    "h1": "Polycarbonate (PC) to Carbon Fiber PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Polycarbonate (PC)",
+      "targetMaterial": "Carbon Fiber PLA",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.29,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Carbon Fiber PLA heavier than Polycarbonate (PC) for identical models?",
+        "answer": "Yes. Carbon Fiber PLA has a physical density of 1.29 g/cm\u00b3 versus Polycarbonate (PC)'s 1.2 g/cm\u00b3, making identical prints roughly 7.5% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Polycarbonate (PC) to Carbon Fiber PLA?",
+        "answer": "Expect to adjust hotend temps from 260\u2013300\u00b0C (Polycarbonate (PC)) to 200\u2013220\u00b0C (Carbon Fiber PLA) and bed temps from 100\u2013120\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pc-to-hips-calculator",
+    "category": "Material Conversion",
+    "title": "Polycarbonate (PC) to HIPS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Polycarbonate (PC) to HIPS. Instant physical density calculator based on material specs.",
+    "h1": "Polycarbonate (PC) to HIPS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Polycarbonate (PC)",
+      "targetMaterial": "HIPS",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is HIPS lighter than Polycarbonate (PC) for identical models?",
+        "answer": "Yes. HIPS has a physical density of 1.04 g/cm\u00b3 versus Polycarbonate (PC)'s 1.2 g/cm\u00b3, making identical prints roughly 13.33% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Polycarbonate (PC) to HIPS?",
+        "answer": "Expect to adjust hotend temps from 260\u2013300\u00b0C (Polycarbonate (PC)) to 230\u2013250\u00b0C (HIPS) and bed temps from 100\u2013120\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pc-to-pvb-calculator",
+    "category": "Material Conversion",
+    "title": "Polycarbonate (PC) to PVB Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Polycarbonate (PC) to PVB. Instant physical density calculator based on material specs.",
+    "h1": "Polycarbonate (PC) to PVB Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Polycarbonate (PC)",
+      "targetMaterial": "PVB",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.1,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PVB lighter than Polycarbonate (PC) for identical models?",
+        "answer": "Yes. PVB has a physical density of 1.1 g/cm\u00b3 versus Polycarbonate (PC)'s 1.2 g/cm\u00b3, making identical prints roughly 8.33% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Polycarbonate (PC) to PVB?",
+        "answer": "Expect to adjust hotend temps from 260\u2013300\u00b0C (Polycarbonate (PC)) to 200\u2013220\u00b0C (PVB) and bed temps from 100\u2013120\u00b0C to 60\u201375\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "resin-to-pla-calculator",
+    "category": "Material Conversion",
+    "title": "Standard Resin to PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Standard Resin to PLA. Instant physical density calculator based on material specs.",
+    "h1": "Standard Resin to PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Standard Resin",
+      "targetMaterial": "PLA",
+      "sourceDensity": 1.15,
+      "targetDensity": 1.24,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PLA heavier than Standard Resin for identical models?",
+        "answer": "Yes. PLA has a physical density of 1.24 g/cm\u00b3 versus Standard Resin's 1.15 g/cm\u00b3, making identical prints roughly 7.83% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Standard Resin to PLA?",
+        "answer": "Expect to adjust hotend temps from UV 405nm (Standard Resin) to 190\u2013220\u00b0C (PLA) and bed temps from N/A to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "resin-to-petg-calculator",
+    "category": "Material Conversion",
+    "title": "Standard Resin to PETG Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Standard Resin to PETG. Instant physical density calculator based on material specs.",
+    "h1": "Standard Resin to PETG Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Standard Resin",
+      "targetMaterial": "PETG",
+      "sourceDensity": 1.15,
+      "targetDensity": 1.27,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PETG heavier than Standard Resin for identical models?",
+        "answer": "Yes. PETG has a physical density of 1.27 g/cm\u00b3 versus Standard Resin's 1.15 g/cm\u00b3, making identical prints roughly 10.43% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Standard Resin to PETG?",
+        "answer": "Expect to adjust hotend temps from UV 405nm (Standard Resin) to 230\u2013250\u00b0C (PETG) and bed temps from N/A to 70\u201380\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "resin-to-abs-calculator",
+    "category": "Material Conversion",
+    "title": "Standard Resin to ABS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Standard Resin to ABS. Instant physical density calculator based on material specs.",
+    "h1": "Standard Resin to ABS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Standard Resin",
+      "targetMaterial": "ABS",
+      "sourceDensity": 1.15,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ABS lighter than Standard Resin for identical models?",
+        "answer": "Yes. ABS has a physical density of 1.04 g/cm\u00b3 versus Standard Resin's 1.15 g/cm\u00b3, making identical prints roughly 9.57% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Standard Resin to ABS?",
+        "answer": "Expect to adjust hotend temps from UV 405nm (Standard Resin) to 230\u2013260\u00b0C (ABS) and bed temps from N/A to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "resin-to-tpu-calculator",
+    "category": "Material Conversion",
+    "title": "Standard Resin to TPU Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Standard Resin to TPU. Instant physical density calculator based on material specs.",
+    "h1": "Standard Resin to TPU Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Standard Resin",
+      "targetMaterial": "TPU",
+      "sourceDensity": 1.15,
+      "targetDensity": 1.21,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is TPU heavier than Standard Resin for identical models?",
+        "answer": "Yes. TPU has a physical density of 1.21 g/cm\u00b3 versus Standard Resin's 1.15 g/cm\u00b3, making identical prints roughly 5.22% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Standard Resin to TPU?",
+        "answer": "Expect to adjust hotend temps from UV 405nm (Standard Resin) to 210\u2013230\u00b0C (TPU) and bed temps from N/A to 30\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "resin-to-nylon-calculator",
+    "category": "Material Conversion",
+    "title": "Standard Resin to Nylon (PA) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Standard Resin to Nylon (PA). Instant physical density calculator based on material specs.",
+    "h1": "Standard Resin to Nylon (PA) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Standard Resin",
+      "targetMaterial": "Nylon (PA)",
+      "sourceDensity": 1.15,
+      "targetDensity": 1.14,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Nylon (PA) lighter than Standard Resin for identical models?",
+        "answer": "Yes. Nylon (PA) has a physical density of 1.14 g/cm\u00b3 versus Standard Resin's 1.15 g/cm\u00b3, making identical prints roughly 0.87% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Standard Resin to Nylon (PA)?",
+        "answer": "Expect to adjust hotend temps from UV 405nm (Standard Resin) to 240\u2013270\u00b0C (Nylon (PA)) and bed temps from N/A to 70\u201390\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "resin-to-asa-calculator",
+    "category": "Material Conversion",
+    "title": "Standard Resin to ASA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Standard Resin to ASA. Instant physical density calculator based on material specs.",
+    "h1": "Standard Resin to ASA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Standard Resin",
+      "targetMaterial": "ASA",
+      "sourceDensity": 1.15,
+      "targetDensity": 1.07,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ASA lighter than Standard Resin for identical models?",
+        "answer": "Yes. ASA has a physical density of 1.07 g/cm\u00b3 versus Standard Resin's 1.15 g/cm\u00b3, making identical prints roughly 6.96% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Standard Resin to ASA?",
+        "answer": "Expect to adjust hotend temps from UV 405nm (Standard Resin) to 240\u2013260\u00b0C (ASA) and bed temps from N/A to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "resin-to-pc-calculator",
+    "category": "Material Conversion",
+    "title": "Standard Resin to Polycarbonate (PC) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Standard Resin to Polycarbonate (PC). Instant physical density calculator based on material specs.",
+    "h1": "Standard Resin to Polycarbonate (PC) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Standard Resin",
+      "targetMaterial": "Polycarbonate (PC)",
+      "sourceDensity": 1.15,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Polycarbonate (PC) heavier than Standard Resin for identical models?",
+        "answer": "Yes. Polycarbonate (PC) has a physical density of 1.2 g/cm\u00b3 versus Standard Resin's 1.15 g/cm\u00b3, making identical prints roughly 4.35% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Standard Resin to Polycarbonate (PC)?",
+        "answer": "Expect to adjust hotend temps from UV 405nm (Standard Resin) to 260\u2013300\u00b0C (Polycarbonate (PC)) and bed temps from N/A to 100\u2013120\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "resin-to-wood-pla-calculator",
+    "category": "Material Conversion",
+    "title": "Standard Resin to Wood PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Standard Resin to Wood PLA. Instant physical density calculator based on material specs.",
+    "h1": "Standard Resin to Wood PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Standard Resin",
+      "targetMaterial": "Wood PLA",
+      "sourceDensity": 1.15,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Wood PLA heavier than Standard Resin for identical models?",
+        "answer": "Yes. Wood PLA has a physical density of 1.2 g/cm\u00b3 versus Standard Resin's 1.15 g/cm\u00b3, making identical prints roughly 4.35% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Standard Resin to Wood PLA?",
+        "answer": "Expect to adjust hotend temps from UV 405nm (Standard Resin) to 190\u2013220\u00b0C (Wood PLA) and bed temps from N/A to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "resin-to-cf-pla-calculator",
+    "category": "Material Conversion",
+    "title": "Standard Resin to Carbon Fiber PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Standard Resin to Carbon Fiber PLA. Instant physical density calculator based on material specs.",
+    "h1": "Standard Resin to Carbon Fiber PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Standard Resin",
+      "targetMaterial": "Carbon Fiber PLA",
+      "sourceDensity": 1.15,
+      "targetDensity": 1.29,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Carbon Fiber PLA heavier than Standard Resin for identical models?",
+        "answer": "Yes. Carbon Fiber PLA has a physical density of 1.29 g/cm\u00b3 versus Standard Resin's 1.15 g/cm\u00b3, making identical prints roughly 12.17% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Standard Resin to Carbon Fiber PLA?",
+        "answer": "Expect to adjust hotend temps from UV 405nm (Standard Resin) to 200\u2013220\u00b0C (Carbon Fiber PLA) and bed temps from N/A to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "resin-to-hips-calculator",
+    "category": "Material Conversion",
+    "title": "Standard Resin to HIPS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Standard Resin to HIPS. Instant physical density calculator based on material specs.",
+    "h1": "Standard Resin to HIPS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Standard Resin",
+      "targetMaterial": "HIPS",
+      "sourceDensity": 1.15,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is HIPS lighter than Standard Resin for identical models?",
+        "answer": "Yes. HIPS has a physical density of 1.04 g/cm\u00b3 versus Standard Resin's 1.15 g/cm\u00b3, making identical prints roughly 9.57% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Standard Resin to HIPS?",
+        "answer": "Expect to adjust hotend temps from UV 405nm (Standard Resin) to 230\u2013250\u00b0C (HIPS) and bed temps from N/A to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "resin-to-pvb-calculator",
+    "category": "Material Conversion",
+    "title": "Standard Resin to PVB Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Standard Resin to PVB. Instant physical density calculator based on material specs.",
+    "h1": "Standard Resin to PVB Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Standard Resin",
+      "targetMaterial": "PVB",
+      "sourceDensity": 1.15,
+      "targetDensity": 1.1,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PVB lighter than Standard Resin for identical models?",
+        "answer": "Yes. PVB has a physical density of 1.1 g/cm\u00b3 versus Standard Resin's 1.15 g/cm\u00b3, making identical prints roughly 4.35% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Standard Resin to PVB?",
+        "answer": "Expect to adjust hotend temps from UV 405nm (Standard Resin) to 200\u2013220\u00b0C (PVB) and bed temps from N/A to 60\u201375\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "wood-pla-to-pla-calculator",
+    "category": "Material Conversion",
+    "title": "Wood PLA to PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Wood PLA to PLA. Instant physical density calculator based on material specs.",
+    "h1": "Wood PLA to PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Wood PLA",
+      "targetMaterial": "PLA",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.24,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PLA heavier than Wood PLA for identical models?",
+        "answer": "Yes. PLA has a physical density of 1.24 g/cm\u00b3 versus Wood PLA's 1.2 g/cm\u00b3, making identical prints roughly 3.33% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Wood PLA to PLA?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (Wood PLA) to 190\u2013220\u00b0C (PLA) and bed temps from 50\u201360\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "wood-pla-to-petg-calculator",
+    "category": "Material Conversion",
+    "title": "Wood PLA to PETG Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Wood PLA to PETG. Instant physical density calculator based on material specs.",
+    "h1": "Wood PLA to PETG Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Wood PLA",
+      "targetMaterial": "PETG",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.27,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PETG heavier than Wood PLA for identical models?",
+        "answer": "Yes. PETG has a physical density of 1.27 g/cm\u00b3 versus Wood PLA's 1.2 g/cm\u00b3, making identical prints roughly 5.83% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Wood PLA to PETG?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (Wood PLA) to 230\u2013250\u00b0C (PETG) and bed temps from 50\u201360\u00b0C to 70\u201380\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "wood-pla-to-abs-calculator",
+    "category": "Material Conversion",
+    "title": "Wood PLA to ABS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Wood PLA to ABS. Instant physical density calculator based on material specs.",
+    "h1": "Wood PLA to ABS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Wood PLA",
+      "targetMaterial": "ABS",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ABS lighter than Wood PLA for identical models?",
+        "answer": "Yes. ABS has a physical density of 1.04 g/cm\u00b3 versus Wood PLA's 1.2 g/cm\u00b3, making identical prints roughly 13.33% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Wood PLA to ABS?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (Wood PLA) to 230\u2013260\u00b0C (ABS) and bed temps from 50\u201360\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "wood-pla-to-tpu-calculator",
+    "category": "Material Conversion",
+    "title": "Wood PLA to TPU Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Wood PLA to TPU. Instant physical density calculator based on material specs.",
+    "h1": "Wood PLA to TPU Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Wood PLA",
+      "targetMaterial": "TPU",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.21,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is TPU heavier than Wood PLA for identical models?",
+        "answer": "Yes. TPU has a physical density of 1.21 g/cm\u00b3 versus Wood PLA's 1.2 g/cm\u00b3, making identical prints roughly 0.83% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Wood PLA to TPU?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (Wood PLA) to 210\u2013230\u00b0C (TPU) and bed temps from 50\u201360\u00b0C to 30\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "wood-pla-to-nylon-calculator",
+    "category": "Material Conversion",
+    "title": "Wood PLA to Nylon (PA) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Wood PLA to Nylon (PA). Instant physical density calculator based on material specs.",
+    "h1": "Wood PLA to Nylon (PA) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Wood PLA",
+      "targetMaterial": "Nylon (PA)",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.14,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Nylon (PA) lighter than Wood PLA for identical models?",
+        "answer": "Yes. Nylon (PA) has a physical density of 1.14 g/cm\u00b3 versus Wood PLA's 1.2 g/cm\u00b3, making identical prints roughly 5.0% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Wood PLA to Nylon (PA)?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (Wood PLA) to 240\u2013270\u00b0C (Nylon (PA)) and bed temps from 50\u201360\u00b0C to 70\u201390\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "wood-pla-to-asa-calculator",
+    "category": "Material Conversion",
+    "title": "Wood PLA to ASA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Wood PLA to ASA. Instant physical density calculator based on material specs.",
+    "h1": "Wood PLA to ASA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Wood PLA",
+      "targetMaterial": "ASA",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.07,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ASA lighter than Wood PLA for identical models?",
+        "answer": "Yes. ASA has a physical density of 1.07 g/cm\u00b3 versus Wood PLA's 1.2 g/cm\u00b3, making identical prints roughly 10.83% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Wood PLA to ASA?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (Wood PLA) to 240\u2013260\u00b0C (ASA) and bed temps from 50\u201360\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "wood-pla-to-pc-calculator",
+    "category": "Material Conversion",
+    "title": "Wood PLA to Polycarbonate (PC) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Wood PLA to Polycarbonate (PC). Instant physical density calculator based on material specs.",
+    "h1": "Wood PLA to Polycarbonate (PC) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Wood PLA",
+      "targetMaterial": "Polycarbonate (PC)",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Does Polycarbonate (PC) weigh the same as Wood PLA for identical models?",
+        "answer": "Yes. Polycarbonate (PC) has a physical density of 1.2 g/cm\u00b3 versus Wood PLA's 1.2 g/cm\u00b3, making identical prints roughly the same weight."
+      },
+      {
+        "question": "What temperature changes are required switching from Wood PLA to Polycarbonate (PC)?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (Wood PLA) to 260\u2013300\u00b0C (Polycarbonate (PC)) and bed temps from 50\u201360\u00b0C to 100\u2013120\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "wood-pla-to-resin-calculator",
+    "category": "Material Conversion",
+    "title": "Wood PLA to Standard Resin Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Wood PLA to Standard Resin. Instant physical density calculator based on material specs.",
+    "h1": "Wood PLA to Standard Resin Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Wood PLA",
+      "targetMaterial": "Standard Resin",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.15,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Standard Resin lighter than Wood PLA for identical models?",
+        "answer": "Yes. Standard Resin has a physical density of 1.15 g/cm\u00b3 versus Wood PLA's 1.2 g/cm\u00b3, making identical prints roughly 4.17% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Wood PLA to Standard Resin?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (Wood PLA) to UV 405nm (Standard Resin) and bed temps from 50\u201360\u00b0C to N/A."
+      }
+    ]
+  },
+  {
+    "slug": "wood-pla-to-cf-pla-calculator",
+    "category": "Material Conversion",
+    "title": "Wood PLA to Carbon Fiber PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Wood PLA to Carbon Fiber PLA. Instant physical density calculator based on material specs.",
+    "h1": "Wood PLA to Carbon Fiber PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Wood PLA",
+      "targetMaterial": "Carbon Fiber PLA",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.29,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Carbon Fiber PLA heavier than Wood PLA for identical models?",
+        "answer": "Yes. Carbon Fiber PLA has a physical density of 1.29 g/cm\u00b3 versus Wood PLA's 1.2 g/cm\u00b3, making identical prints roughly 7.5% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from Wood PLA to Carbon Fiber PLA?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (Wood PLA) to 200\u2013220\u00b0C (Carbon Fiber PLA) and bed temps from 50\u201360\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "wood-pla-to-hips-calculator",
+    "category": "Material Conversion",
+    "title": "Wood PLA to HIPS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Wood PLA to HIPS. Instant physical density calculator based on material specs.",
+    "h1": "Wood PLA to HIPS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Wood PLA",
+      "targetMaterial": "HIPS",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is HIPS lighter than Wood PLA for identical models?",
+        "answer": "Yes. HIPS has a physical density of 1.04 g/cm\u00b3 versus Wood PLA's 1.2 g/cm\u00b3, making identical prints roughly 13.33% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Wood PLA to HIPS?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (Wood PLA) to 230\u2013250\u00b0C (HIPS) and bed temps from 50\u201360\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "wood-pla-to-pvb-calculator",
+    "category": "Material Conversion",
+    "title": "Wood PLA to PVB Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Wood PLA to PVB. Instant physical density calculator based on material specs.",
+    "h1": "Wood PLA to PVB Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Wood PLA",
+      "targetMaterial": "PVB",
+      "sourceDensity": 1.2,
+      "targetDensity": 1.1,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PVB lighter than Wood PLA for identical models?",
+        "answer": "Yes. PVB has a physical density of 1.1 g/cm\u00b3 versus Wood PLA's 1.2 g/cm\u00b3, making identical prints roughly 8.33% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Wood PLA to PVB?",
+        "answer": "Expect to adjust hotend temps from 190\u2013220\u00b0C (Wood PLA) to 200\u2013220\u00b0C (PVB) and bed temps from 50\u201360\u00b0C to 60\u201375\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "cf-pla-to-pla-calculator",
+    "category": "Material Conversion",
+    "title": "Carbon Fiber PLA to PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Carbon Fiber PLA to PLA. Instant physical density calculator based on material specs.",
+    "h1": "Carbon Fiber PLA to PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Carbon Fiber PLA",
+      "targetMaterial": "PLA",
+      "sourceDensity": 1.29,
+      "targetDensity": 1.24,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PLA lighter than Carbon Fiber PLA for identical models?",
+        "answer": "Yes. PLA has a physical density of 1.24 g/cm\u00b3 versus Carbon Fiber PLA's 1.29 g/cm\u00b3, making identical prints roughly 3.88% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Carbon Fiber PLA to PLA?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (Carbon Fiber PLA) to 190\u2013220\u00b0C (PLA) and bed temps from 50\u201360\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "cf-pla-to-petg-calculator",
+    "category": "Material Conversion",
+    "title": "Carbon Fiber PLA to PETG Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Carbon Fiber PLA to PETG. Instant physical density calculator based on material specs.",
+    "h1": "Carbon Fiber PLA to PETG Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Carbon Fiber PLA",
+      "targetMaterial": "PETG",
+      "sourceDensity": 1.29,
+      "targetDensity": 1.27,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PETG lighter than Carbon Fiber PLA for identical models?",
+        "answer": "Yes. PETG has a physical density of 1.27 g/cm\u00b3 versus Carbon Fiber PLA's 1.29 g/cm\u00b3, making identical prints roughly 1.55% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Carbon Fiber PLA to PETG?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (Carbon Fiber PLA) to 230\u2013250\u00b0C (PETG) and bed temps from 50\u201360\u00b0C to 70\u201380\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "cf-pla-to-abs-calculator",
+    "category": "Material Conversion",
+    "title": "Carbon Fiber PLA to ABS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Carbon Fiber PLA to ABS. Instant physical density calculator based on material specs.",
+    "h1": "Carbon Fiber PLA to ABS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Carbon Fiber PLA",
+      "targetMaterial": "ABS",
+      "sourceDensity": 1.29,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ABS lighter than Carbon Fiber PLA for identical models?",
+        "answer": "Yes. ABS has a physical density of 1.04 g/cm\u00b3 versus Carbon Fiber PLA's 1.29 g/cm\u00b3, making identical prints roughly 19.38% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Carbon Fiber PLA to ABS?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (Carbon Fiber PLA) to 230\u2013260\u00b0C (ABS) and bed temps from 50\u201360\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "cf-pla-to-tpu-calculator",
+    "category": "Material Conversion",
+    "title": "Carbon Fiber PLA to TPU Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Carbon Fiber PLA to TPU. Instant physical density calculator based on material specs.",
+    "h1": "Carbon Fiber PLA to TPU Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Carbon Fiber PLA",
+      "targetMaterial": "TPU",
+      "sourceDensity": 1.29,
+      "targetDensity": 1.21,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is TPU lighter than Carbon Fiber PLA for identical models?",
+        "answer": "Yes. TPU has a physical density of 1.21 g/cm\u00b3 versus Carbon Fiber PLA's 1.29 g/cm\u00b3, making identical prints roughly 6.2% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Carbon Fiber PLA to TPU?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (Carbon Fiber PLA) to 210\u2013230\u00b0C (TPU) and bed temps from 50\u201360\u00b0C to 30\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "cf-pla-to-nylon-calculator",
+    "category": "Material Conversion",
+    "title": "Carbon Fiber PLA to Nylon (PA) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Carbon Fiber PLA to Nylon (PA). Instant physical density calculator based on material specs.",
+    "h1": "Carbon Fiber PLA to Nylon (PA) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Carbon Fiber PLA",
+      "targetMaterial": "Nylon (PA)",
+      "sourceDensity": 1.29,
+      "targetDensity": 1.14,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Nylon (PA) lighter than Carbon Fiber PLA for identical models?",
+        "answer": "Yes. Nylon (PA) has a physical density of 1.14 g/cm\u00b3 versus Carbon Fiber PLA's 1.29 g/cm\u00b3, making identical prints roughly 11.63% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Carbon Fiber PLA to Nylon (PA)?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (Carbon Fiber PLA) to 240\u2013270\u00b0C (Nylon (PA)) and bed temps from 50\u201360\u00b0C to 70\u201390\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "cf-pla-to-asa-calculator",
+    "category": "Material Conversion",
+    "title": "Carbon Fiber PLA to ASA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Carbon Fiber PLA to ASA. Instant physical density calculator based on material specs.",
+    "h1": "Carbon Fiber PLA to ASA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Carbon Fiber PLA",
+      "targetMaterial": "ASA",
+      "sourceDensity": 1.29,
+      "targetDensity": 1.07,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ASA lighter than Carbon Fiber PLA for identical models?",
+        "answer": "Yes. ASA has a physical density of 1.07 g/cm\u00b3 versus Carbon Fiber PLA's 1.29 g/cm\u00b3, making identical prints roughly 17.05% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Carbon Fiber PLA to ASA?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (Carbon Fiber PLA) to 240\u2013260\u00b0C (ASA) and bed temps from 50\u201360\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "cf-pla-to-pc-calculator",
+    "category": "Material Conversion",
+    "title": "Carbon Fiber PLA to Polycarbonate (PC) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Carbon Fiber PLA to Polycarbonate (PC). Instant physical density calculator based on material specs.",
+    "h1": "Carbon Fiber PLA to Polycarbonate (PC) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Carbon Fiber PLA",
+      "targetMaterial": "Polycarbonate (PC)",
+      "sourceDensity": 1.29,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Polycarbonate (PC) lighter than Carbon Fiber PLA for identical models?",
+        "answer": "Yes. Polycarbonate (PC) has a physical density of 1.2 g/cm\u00b3 versus Carbon Fiber PLA's 1.29 g/cm\u00b3, making identical prints roughly 6.98% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Carbon Fiber PLA to Polycarbonate (PC)?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (Carbon Fiber PLA) to 260\u2013300\u00b0C (Polycarbonate (PC)) and bed temps from 50\u201360\u00b0C to 100\u2013120\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "cf-pla-to-resin-calculator",
+    "category": "Material Conversion",
+    "title": "Carbon Fiber PLA to Standard Resin Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Carbon Fiber PLA to Standard Resin. Instant physical density calculator based on material specs.",
+    "h1": "Carbon Fiber PLA to Standard Resin Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Carbon Fiber PLA",
+      "targetMaterial": "Standard Resin",
+      "sourceDensity": 1.29,
+      "targetDensity": 1.15,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Standard Resin lighter than Carbon Fiber PLA for identical models?",
+        "answer": "Yes. Standard Resin has a physical density of 1.15 g/cm\u00b3 versus Carbon Fiber PLA's 1.29 g/cm\u00b3, making identical prints roughly 10.85% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Carbon Fiber PLA to Standard Resin?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (Carbon Fiber PLA) to UV 405nm (Standard Resin) and bed temps from 50\u201360\u00b0C to N/A."
+      }
+    ]
+  },
+  {
+    "slug": "cf-pla-to-wood-pla-calculator",
+    "category": "Material Conversion",
+    "title": "Carbon Fiber PLA to Wood PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Carbon Fiber PLA to Wood PLA. Instant physical density calculator based on material specs.",
+    "h1": "Carbon Fiber PLA to Wood PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Carbon Fiber PLA",
+      "targetMaterial": "Wood PLA",
+      "sourceDensity": 1.29,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Wood PLA lighter than Carbon Fiber PLA for identical models?",
+        "answer": "Yes. Wood PLA has a physical density of 1.2 g/cm\u00b3 versus Carbon Fiber PLA's 1.29 g/cm\u00b3, making identical prints roughly 6.98% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Carbon Fiber PLA to Wood PLA?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (Carbon Fiber PLA) to 190\u2013220\u00b0C (Wood PLA) and bed temps from 50\u201360\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "cf-pla-to-hips-calculator",
+    "category": "Material Conversion",
+    "title": "Carbon Fiber PLA to HIPS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Carbon Fiber PLA to HIPS. Instant physical density calculator based on material specs.",
+    "h1": "Carbon Fiber PLA to HIPS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Carbon Fiber PLA",
+      "targetMaterial": "HIPS",
+      "sourceDensity": 1.29,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is HIPS lighter than Carbon Fiber PLA for identical models?",
+        "answer": "Yes. HIPS has a physical density of 1.04 g/cm\u00b3 versus Carbon Fiber PLA's 1.29 g/cm\u00b3, making identical prints roughly 19.38% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Carbon Fiber PLA to HIPS?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (Carbon Fiber PLA) to 230\u2013250\u00b0C (HIPS) and bed temps from 50\u201360\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "cf-pla-to-pvb-calculator",
+    "category": "Material Conversion",
+    "title": "Carbon Fiber PLA to PVB Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from Carbon Fiber PLA to PVB. Instant physical density calculator based on material specs.",
+    "h1": "Carbon Fiber PLA to PVB Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "Carbon Fiber PLA",
+      "targetMaterial": "PVB",
+      "sourceDensity": 1.29,
+      "targetDensity": 1.1,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PVB lighter than Carbon Fiber PLA for identical models?",
+        "answer": "Yes. PVB has a physical density of 1.1 g/cm\u00b3 versus Carbon Fiber PLA's 1.29 g/cm\u00b3, making identical prints roughly 14.73% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from Carbon Fiber PLA to PVB?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (Carbon Fiber PLA) to 200\u2013220\u00b0C (PVB) and bed temps from 50\u201360\u00b0C to 60\u201375\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "hips-to-pla-calculator",
+    "category": "Material Conversion",
+    "title": "HIPS to PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from HIPS to PLA. Instant physical density calculator based on material specs.",
+    "h1": "HIPS to PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "HIPS",
+      "targetMaterial": "PLA",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.24,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PLA heavier than HIPS for identical models?",
+        "answer": "Yes. PLA has a physical density of 1.24 g/cm\u00b3 versus HIPS's 1.04 g/cm\u00b3, making identical prints roughly 19.23% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from HIPS to PLA?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (HIPS) to 190\u2013220\u00b0C (PLA) and bed temps from 90\u2013110\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "hips-to-petg-calculator",
+    "category": "Material Conversion",
+    "title": "HIPS to PETG Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from HIPS to PETG. Instant physical density calculator based on material specs.",
+    "h1": "HIPS to PETG Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "HIPS",
+      "targetMaterial": "PETG",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.27,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PETG heavier than HIPS for identical models?",
+        "answer": "Yes. PETG has a physical density of 1.27 g/cm\u00b3 versus HIPS's 1.04 g/cm\u00b3, making identical prints roughly 22.12% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from HIPS to PETG?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (HIPS) to 230\u2013250\u00b0C (PETG) and bed temps from 90\u2013110\u00b0C to 70\u201380\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "hips-to-abs-calculator",
+    "category": "Material Conversion",
+    "title": "HIPS to ABS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from HIPS to ABS. Instant physical density calculator based on material specs.",
+    "h1": "HIPS to ABS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "HIPS",
+      "targetMaterial": "ABS",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Does ABS weigh the same as HIPS for identical models?",
+        "answer": "Yes. ABS has a physical density of 1.04 g/cm\u00b3 versus HIPS's 1.04 g/cm\u00b3, making identical prints roughly the same weight."
+      },
+      {
+        "question": "What temperature changes are required switching from HIPS to ABS?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (HIPS) to 230\u2013260\u00b0C (ABS) and bed temps from 90\u2013110\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "hips-to-tpu-calculator",
+    "category": "Material Conversion",
+    "title": "HIPS to TPU Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from HIPS to TPU. Instant physical density calculator based on material specs.",
+    "h1": "HIPS to TPU Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "HIPS",
+      "targetMaterial": "TPU",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.21,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is TPU heavier than HIPS for identical models?",
+        "answer": "Yes. TPU has a physical density of 1.21 g/cm\u00b3 versus HIPS's 1.04 g/cm\u00b3, making identical prints roughly 16.35% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from HIPS to TPU?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (HIPS) to 210\u2013230\u00b0C (TPU) and bed temps from 90\u2013110\u00b0C to 30\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "hips-to-nylon-calculator",
+    "category": "Material Conversion",
+    "title": "HIPS to Nylon (PA) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from HIPS to Nylon (PA). Instant physical density calculator based on material specs.",
+    "h1": "HIPS to Nylon (PA) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "HIPS",
+      "targetMaterial": "Nylon (PA)",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.14,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Nylon (PA) heavier than HIPS for identical models?",
+        "answer": "Yes. Nylon (PA) has a physical density of 1.14 g/cm\u00b3 versus HIPS's 1.04 g/cm\u00b3, making identical prints roughly 9.62% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from HIPS to Nylon (PA)?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (HIPS) to 240\u2013270\u00b0C (Nylon (PA)) and bed temps from 90\u2013110\u00b0C to 70\u201390\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "hips-to-asa-calculator",
+    "category": "Material Conversion",
+    "title": "HIPS to ASA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from HIPS to ASA. Instant physical density calculator based on material specs.",
+    "h1": "HIPS to ASA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "HIPS",
+      "targetMaterial": "ASA",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.07,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ASA heavier than HIPS for identical models?",
+        "answer": "Yes. ASA has a physical density of 1.07 g/cm\u00b3 versus HIPS's 1.04 g/cm\u00b3, making identical prints roughly 2.88% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from HIPS to ASA?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (HIPS) to 240\u2013260\u00b0C (ASA) and bed temps from 90\u2013110\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "hips-to-pc-calculator",
+    "category": "Material Conversion",
+    "title": "HIPS to Polycarbonate (PC) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from HIPS to Polycarbonate (PC). Instant physical density calculator based on material specs.",
+    "h1": "HIPS to Polycarbonate (PC) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "HIPS",
+      "targetMaterial": "Polycarbonate (PC)",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Polycarbonate (PC) heavier than HIPS for identical models?",
+        "answer": "Yes. Polycarbonate (PC) has a physical density of 1.2 g/cm\u00b3 versus HIPS's 1.04 g/cm\u00b3, making identical prints roughly 15.38% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from HIPS to Polycarbonate (PC)?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (HIPS) to 260\u2013300\u00b0C (Polycarbonate (PC)) and bed temps from 90\u2013110\u00b0C to 100\u2013120\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "hips-to-resin-calculator",
+    "category": "Material Conversion",
+    "title": "HIPS to Standard Resin Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from HIPS to Standard Resin. Instant physical density calculator based on material specs.",
+    "h1": "HIPS to Standard Resin Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "HIPS",
+      "targetMaterial": "Standard Resin",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.15,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Standard Resin heavier than HIPS for identical models?",
+        "answer": "Yes. Standard Resin has a physical density of 1.15 g/cm\u00b3 versus HIPS's 1.04 g/cm\u00b3, making identical prints roughly 10.58% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from HIPS to Standard Resin?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (HIPS) to UV 405nm (Standard Resin) and bed temps from 90\u2013110\u00b0C to N/A."
+      }
+    ]
+  },
+  {
+    "slug": "hips-to-wood-pla-calculator",
+    "category": "Material Conversion",
+    "title": "HIPS to Wood PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from HIPS to Wood PLA. Instant physical density calculator based on material specs.",
+    "h1": "HIPS to Wood PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "HIPS",
+      "targetMaterial": "Wood PLA",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Wood PLA heavier than HIPS for identical models?",
+        "answer": "Yes. Wood PLA has a physical density of 1.2 g/cm\u00b3 versus HIPS's 1.04 g/cm\u00b3, making identical prints roughly 15.38% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from HIPS to Wood PLA?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (HIPS) to 190\u2013220\u00b0C (Wood PLA) and bed temps from 90\u2013110\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "hips-to-cf-pla-calculator",
+    "category": "Material Conversion",
+    "title": "HIPS to Carbon Fiber PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from HIPS to Carbon Fiber PLA. Instant physical density calculator based on material specs.",
+    "h1": "HIPS to Carbon Fiber PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "HIPS",
+      "targetMaterial": "Carbon Fiber PLA",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.29,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Carbon Fiber PLA heavier than HIPS for identical models?",
+        "answer": "Yes. Carbon Fiber PLA has a physical density of 1.29 g/cm\u00b3 versus HIPS's 1.04 g/cm\u00b3, making identical prints roughly 24.04% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from HIPS to Carbon Fiber PLA?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (HIPS) to 200\u2013220\u00b0C (Carbon Fiber PLA) and bed temps from 90\u2013110\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "hips-to-pvb-calculator",
+    "category": "Material Conversion",
+    "title": "HIPS to PVB Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from HIPS to PVB. Instant physical density calculator based on material specs.",
+    "h1": "HIPS to PVB Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "HIPS",
+      "targetMaterial": "PVB",
+      "sourceDensity": 1.04,
+      "targetDensity": 1.1,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PVB heavier than HIPS for identical models?",
+        "answer": "Yes. PVB has a physical density of 1.1 g/cm\u00b3 versus HIPS's 1.04 g/cm\u00b3, making identical prints roughly 5.77% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from HIPS to PVB?",
+        "answer": "Expect to adjust hotend temps from 230\u2013250\u00b0C (HIPS) to 200\u2013220\u00b0C (PVB) and bed temps from 90\u2013110\u00b0C to 60\u201375\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pvb-to-pla-calculator",
+    "category": "Material Conversion",
+    "title": "PVB to PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PVB to PLA. Instant physical density calculator based on material specs.",
+    "h1": "PVB to PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PVB",
+      "targetMaterial": "PLA",
+      "sourceDensity": 1.1,
+      "targetDensity": 1.24,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PLA heavier than PVB for identical models?",
+        "answer": "Yes. PLA has a physical density of 1.24 g/cm\u00b3 versus PVB's 1.1 g/cm\u00b3, making identical prints roughly 12.73% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from PVB to PLA?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (PVB) to 190\u2013220\u00b0C (PLA) and bed temps from 60\u201375\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pvb-to-petg-calculator",
+    "category": "Material Conversion",
+    "title": "PVB to PETG Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PVB to PETG. Instant physical density calculator based on material specs.",
+    "h1": "PVB to PETG Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PVB",
+      "targetMaterial": "PETG",
+      "sourceDensity": 1.1,
+      "targetDensity": 1.27,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is PETG heavier than PVB for identical models?",
+        "answer": "Yes. PETG has a physical density of 1.27 g/cm\u00b3 versus PVB's 1.1 g/cm\u00b3, making identical prints roughly 15.45% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from PVB to PETG?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (PVB) to 230\u2013250\u00b0C (PETG) and bed temps from 60\u201375\u00b0C to 70\u201380\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pvb-to-abs-calculator",
+    "category": "Material Conversion",
+    "title": "PVB to ABS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PVB to ABS. Instant physical density calculator based on material specs.",
+    "h1": "PVB to ABS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PVB",
+      "targetMaterial": "ABS",
+      "sourceDensity": 1.1,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ABS lighter than PVB for identical models?",
+        "answer": "Yes. ABS has a physical density of 1.04 g/cm\u00b3 versus PVB's 1.1 g/cm\u00b3, making identical prints roughly 5.45% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PVB to ABS?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (PVB) to 230\u2013260\u00b0C (ABS) and bed temps from 60\u201375\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pvb-to-tpu-calculator",
+    "category": "Material Conversion",
+    "title": "PVB to TPU Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PVB to TPU. Instant physical density calculator based on material specs.",
+    "h1": "PVB to TPU Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PVB",
+      "targetMaterial": "TPU",
+      "sourceDensity": 1.1,
+      "targetDensity": 1.21,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is TPU heavier than PVB for identical models?",
+        "answer": "Yes. TPU has a physical density of 1.21 g/cm\u00b3 versus PVB's 1.1 g/cm\u00b3, making identical prints roughly 10.0% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from PVB to TPU?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (PVB) to 210\u2013230\u00b0C (TPU) and bed temps from 60\u201375\u00b0C to 30\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pvb-to-nylon-calculator",
+    "category": "Material Conversion",
+    "title": "PVB to Nylon (PA) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PVB to Nylon (PA). Instant physical density calculator based on material specs.",
+    "h1": "PVB to Nylon (PA) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PVB",
+      "targetMaterial": "Nylon (PA)",
+      "sourceDensity": 1.1,
+      "targetDensity": 1.14,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Nylon (PA) heavier than PVB for identical models?",
+        "answer": "Yes. Nylon (PA) has a physical density of 1.14 g/cm\u00b3 versus PVB's 1.1 g/cm\u00b3, making identical prints roughly 3.64% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from PVB to Nylon (PA)?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (PVB) to 240\u2013270\u00b0C (Nylon (PA)) and bed temps from 60\u201375\u00b0C to 70\u201390\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pvb-to-asa-calculator",
+    "category": "Material Conversion",
+    "title": "PVB to ASA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PVB to ASA. Instant physical density calculator based on material specs.",
+    "h1": "PVB to ASA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PVB",
+      "targetMaterial": "ASA",
+      "sourceDensity": 1.1,
+      "targetDensity": 1.07,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is ASA lighter than PVB for identical models?",
+        "answer": "Yes. ASA has a physical density of 1.07 g/cm\u00b3 versus PVB's 1.1 g/cm\u00b3, making identical prints roughly 2.73% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PVB to ASA?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (PVB) to 240\u2013260\u00b0C (ASA) and bed temps from 60\u201375\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pvb-to-pc-calculator",
+    "category": "Material Conversion",
+    "title": "PVB to Polycarbonate (PC) Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PVB to Polycarbonate (PC). Instant physical density calculator based on material specs.",
+    "h1": "PVB to Polycarbonate (PC) Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PVB",
+      "targetMaterial": "Polycarbonate (PC)",
+      "sourceDensity": 1.1,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Polycarbonate (PC) heavier than PVB for identical models?",
+        "answer": "Yes. Polycarbonate (PC) has a physical density of 1.2 g/cm\u00b3 versus PVB's 1.1 g/cm\u00b3, making identical prints roughly 9.09% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from PVB to Polycarbonate (PC)?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (PVB) to 260\u2013300\u00b0C (Polycarbonate (PC)) and bed temps from 60\u201375\u00b0C to 100\u2013120\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pvb-to-resin-calculator",
+    "category": "Material Conversion",
+    "title": "PVB to Standard Resin Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PVB to Standard Resin. Instant physical density calculator based on material specs.",
+    "h1": "PVB to Standard Resin Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PVB",
+      "targetMaterial": "Standard Resin",
+      "sourceDensity": 1.1,
+      "targetDensity": 1.15,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Standard Resin heavier than PVB for identical models?",
+        "answer": "Yes. Standard Resin has a physical density of 1.15 g/cm\u00b3 versus PVB's 1.1 g/cm\u00b3, making identical prints roughly 4.55% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from PVB to Standard Resin?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (PVB) to UV 405nm (Standard Resin) and bed temps from 60\u201375\u00b0C to N/A."
+      }
+    ]
+  },
+  {
+    "slug": "pvb-to-wood-pla-calculator",
+    "category": "Material Conversion",
+    "title": "PVB to Wood PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PVB to Wood PLA. Instant physical density calculator based on material specs.",
+    "h1": "PVB to Wood PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PVB",
+      "targetMaterial": "Wood PLA",
+      "sourceDensity": 1.1,
+      "targetDensity": 1.2,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Wood PLA heavier than PVB for identical models?",
+        "answer": "Yes. Wood PLA has a physical density of 1.2 g/cm\u00b3 versus PVB's 1.1 g/cm\u00b3, making identical prints roughly 9.09% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from PVB to Wood PLA?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (PVB) to 190\u2013220\u00b0C (Wood PLA) and bed temps from 60\u201375\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pvb-to-cf-pla-calculator",
+    "category": "Material Conversion",
+    "title": "PVB to Carbon Fiber PLA Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PVB to Carbon Fiber PLA. Instant physical density calculator based on material specs.",
+    "h1": "PVB to Carbon Fiber PLA Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PVB",
+      "targetMaterial": "Carbon Fiber PLA",
+      "sourceDensity": 1.1,
+      "targetDensity": 1.29,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is Carbon Fiber PLA heavier than PVB for identical models?",
+        "answer": "Yes. Carbon Fiber PLA has a physical density of 1.29 g/cm\u00b3 versus PVB's 1.1 g/cm\u00b3, making identical prints roughly 17.27% heavier."
+      },
+      {
+        "question": "What temperature changes are required switching from PVB to Carbon Fiber PLA?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (PVB) to 200\u2013220\u00b0C (Carbon Fiber PLA) and bed temps from 60\u201375\u00b0C to 50\u201360\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "pvb-to-hips-calculator",
+    "category": "Material Conversion",
+    "title": "PVB to HIPS Weight & Cost Calculator",
+    "metaDescription": "Convert print weight and spool costs from PVB to HIPS. Instant physical density calculator based on material specs.",
+    "h1": "PVB to HIPS Conversion Calculator",
+    "type": "density-converter",
+    "params": {
+      "sourceMaterial": "PVB",
+      "targetMaterial": "HIPS",
+      "sourceDensity": 1.1,
+      "targetDensity": 1.04,
+      "defaultWeightGrams": 150,
+      "defaultPricePerKg": 24.0
+    },
+    "faqs": [
+      {
+        "question": "Is HIPS lighter than PVB for identical models?",
+        "answer": "Yes. HIPS has a physical density of 1.04 g/cm\u00b3 versus PVB's 1.1 g/cm\u00b3, making identical prints roughly 5.45% lighter."
+      },
+      {
+        "question": "What temperature changes are required switching from PVB to HIPS?",
+        "answer": "Expect to adjust hotend temps from 200\u2013220\u00b0C (PVB) to 230\u2013250\u00b0C (HIPS) and bed temps from 60\u201375\u00b0C to 90\u2013110\u00b0C."
+      }
+    ]
+  },
+  {
+    "slug": "stl-mm-to-inches-scale",
+    "category": "CAD & Scaling",
+    "title": "STL mm to Inches Scaling Factor Calculator",
+    "metaDescription": "Calculate exact scale percentages to convert mm models to inches for 3D printing slicers.",
+    "h1": "STL mm to Inches Scaling Factor Calculator",
+    "type": "unit-scaler",
+    "params": {
+      "sourceUnit": "mm",
+      "targetUnit": "inches",
+      "scaleFactorMultiplier": 0.0393701,
+      "defaultDimension": 100
+    },
+    "faqs": [
+      {
+        "question": "Why did my STL import super tiny in Cura or PrusaSlicer?",
+        "answer": "STL files do not store unit headers. If designed in inches and opened in a mm-default slicer, scale the model by 2540% to fix the size."
+      }
+    ]
+  },
+  {
+    "slug": "stl-inches-to-mm-scale",
+    "category": "CAD & Scaling",
+    "title": "STL Inches to mm Scaling Factor Calculator",
+    "metaDescription": "Calculate exact scale percentages to convert inches models to mm for 3D printing slicers.",
+    "h1": "STL Inches to mm Scaling Factor Calculator",
+    "type": "unit-scaler",
+    "params": {
+      "sourceUnit": "inches",
+      "targetUnit": "mm",
+      "scaleFactorMultiplier": 25.4,
+      "defaultDimension": 4
+    },
+    "faqs": [
+      {
+        "question": "Why did my model import massive in my slicer?",
+        "answer": "If your CAD tool exported in millimeters but your slicer assumed inches, scale down to 3.937% (1/25.4th) of its original size."
+      }
+    ]
+  },
+  {
+    "slug": "stl-cm-to-mm-scale",
+    "category": "CAD & Scaling",
+    "title": "STL Centimeters to mm Scaling Factor Calculator",
+    "metaDescription": "Calculate exact scale percentages to convert cm models to mm for 3D printing slicers.",
+    "h1": "STL Centimeters to mm Scaling Factor Calculator",
+    "type": "unit-scaler",
+    "params": {
+      "sourceUnit": "cm",
+      "targetUnit": "mm",
+      "scaleFactorMultiplier": 10.0,
+      "defaultDimension": 10
+    },
+    "faqs": [
+      {
+        "question": "How do I convert a cm STL to mm in slicing software?",
+        "answer": "Scale the model uniform dimensions to 1000% in your slicer's scale tool."
+      }
+    ]
+  },
+  {
+    "slug": "stl-meters-to-mm-scale",
+    "category": "CAD & Scaling",
+    "title": "STL Meters to mm Scale Factor Calculator",
+    "metaDescription": "Calculate exact scale percentages to convert meters models to mm for 3D printing slicers.",
+    "h1": "STL Meters to mm Scale Factor Calculator",
+    "type": "unit-scaler",
+    "params": {
+      "sourceUnit": "meters",
+      "targetUnit": "mm",
+      "scaleFactorMultiplier": 1000.0,
+      "defaultDimension": 1
+    },
+    "faqs": [
+      {
+        "question": "Why is my 3D print model filling the entire build plate instantly?",
+        "answer": "Architectural exports often default to meters. Scale the model down to 0.1% to convert meters to millimeters."
+      }
+    ]
+  },
+  {
+    "slug": "28mm-to-32mm-miniature-scale",
+    "category": "Miniature Scaling",
+    "title": "28mm to 32mm Tabletop Miniature Rescale Calculator",
+    "metaDescription": "Calculate exact scale percentages to convert 28mm models to 32mm for 3D printing slicers.",
+    "h1": "28mm to 32mm Tabletop Miniature Rescale Calculator",
+    "type": "unit-scaler",
+    "params": {
+      "sourceUnit": "28mm",
+      "targetUnit": "32mm",
+      "scaleFactorMultiplier": 1.1428,
+      "defaultDimension": 28
+    },
+    "faqs": [
+      {
+        "question": "What scale percentage converts 28mm minis to heroic 32mm scale?",
+        "answer": "Scale the STL up by 114.28% along all axes in your slicer."
+      }
+    ]
+  },
+  {
+    "slug": "28mm-to-75mm-display-scale",
+    "category": "Miniature Scaling",
+    "title": "28mm to 75mm Display Scale Factor Calculator",
+    "metaDescription": "Calculate exact scale percentages to convert 28mm models to 75mm for 3D printing slicers.",
+    "h1": "28mm to 75mm Display Scale Factor Calculator",
+    "type": "unit-scaler",
+    "params": {
+      "sourceUnit": "28mm",
+      "targetUnit": "75mm",
+      "scaleFactorMultiplier": 2.6785,
+      "defaultDimension": 28
+    },
+    "faqs": [
+      {
+        "question": "How do I upscale a gaming mini to a 75mm painter's scale?",
+        "answer": "Increase the scale factor to 267.85% in your slicing application."
+      }
+    ]
+  },
+  {
+    "slug": "1-12-to-1-6-scale-action-figure",
+    "category": "Model Scaling",
+    "title": "1:12 to 1:6 Scale Props & Accessories Calculator",
+    "metaDescription": "Calculate exact scale percentages to convert 1:12 Scale models to 1:6 Scale for 3D printing slicers.",
+    "h1": "1:12 to 1:6 Scale Props & Accessories Calculator",
+    "type": "unit-scaler",
+    "params": {
+      "sourceUnit": "1:12 Scale",
+      "targetUnit": "1:6 Scale",
+      "scaleFactorMultiplier": 2.0,
+      "defaultDimension": 150
+    },
+    "faqs": [
+      {
+        "question": "How do I scale 6-inch figure props up to 12-inch figure props?",
+        "answer": "Multiply dimensions by 200% across X, Y, and Z axes."
+      }
+    ]
+  }
+]
