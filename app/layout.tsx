@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { Analytics } from '@vercel/analytics/next';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -25,6 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="border-t bg-white mt-16 py-8 text-center text-xs text-slate-500">
           © {new Date().getFullYear()} FabricateToolbox. All physical calculations derived from standard material specs.
         </footer>
+        <Analytics />
       </body>
     </html>
   );
